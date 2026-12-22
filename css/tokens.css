@@ -1,0 +1,168 @@
+:root {
+  color-scheme: light;
+
+  /* Surfaces */
+  --bg-app: #f5f7fa;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f1f5f9;
+  --bg-hover: #e9eef5;
+  --bg-code: #f8fafc;
+  --bg-code-head: #eef2f6;
+
+  /* Text */
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #475569;
+  --text-inverse: #ffffff;
+
+  /* Borders */
+  --border-subtle: #e2e8f0;
+  --border-strong: #cbd5e1;
+
+  /* Overlays */
+  --bg-backdrop: rgba(15, 23, 42, 0.45);
+  --bg-backdrop-modal: rgba(15, 23, 42, 0.52);
+
+  /* Accent */
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --accent-soft: #eff6ff;
+  --accent-border: #93c5fd;
+
+  /* Semantic states */
+  --success: #047857;
+  --success-soft: #ecfdf5;
+  --success-border: #6ee7b7;
+
+  --danger: #be123c;
+  --danger-soft: #fff1f2;
+  --danger-border: #fda4af;
+
+  --warn: #b45309;
+  --warn-soft: #fffbeb;
+  --warn-border: #fcd34d;
+
+  /* Syntax highlighting (Light) */
+  --tok-keyword: #cf222e;
+  --tok-builtin: #6f42c1;
+  --tok-func: #0550ae;
+  --tok-string: #0a3069;
+  --tok-number: #0969da;
+  --tok-comment: #57606a;
+  --tok-operator: #c02664;
+  --tok-decorator: #953800;
+  --tok-blank-bg: #fef3c7;
+  --tok-blank-fg: #92400e;
+  --tok-blank-border: #d97706;
+
+  /* Typography */
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  --font-mono: "JetBrains Mono", "Fira Code", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-math: "STIX Two Math", "Cambria Math", "Latin Modern Math", Georgia, "Times New Roman", serif;
+
+  /* Typographic Role Scale (rem-based to respect browser zoom & root font size) */
+  --text-2xs: 0.6875rem;   /* 11px — micro labels, legend, kbd */
+  --text-xs: 0.75rem;      /* 12px — badges, counts, metadata, code chrome */
+  --text-sm: 0.8125rem;    /* 13px — controls, sidebar nav, buttons, tables */
+  --text-ui: 0.875rem;     /* 14px — modal body, review header, secondary prose */
+  --text-option: 0.9375rem;/* 15px — answer option copy */
+  --text-body: 1rem;       /* 16px — primary reading prose */
+  --text-heading: 1.125rem;/* 18px — modal title, empty-state heading */
+  --text-question: 1.25rem;/* 20px — question H1 index */
+  --text-page: 1.5rem;     /* 24px — setup & results H1 */
+  --text-kpi: 1.75rem;     /* 28px — results KPI figures */
+
+  /* Line heights & tracking */
+  --leading-tight: 1.25;
+  --leading-ui: 1.45;
+  --leading-body: 1.62;
+  --tracking-tight: -0.02em;
+  --tracking-body: 0;
+  --tracking-label: 0.04em;
+  --measure-prose: 72ch;
+
+  /* Radii & Shadows */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 20px 48px rgba(15, 23, 42, 0.16);
+
+  /* Layout sizes */
+  --topbar-h: 58px;
+  --sidebar-w: 300px;
+  --content-max: 860px;
+
+  /* Spacing scale (4px base) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
+  --space-12: 48px;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg-app: #0b1120;
+  --bg-surface: #111827;
+  --bg-subtle: #1b2434;
+  --bg-hover: #253044;
+  --bg-code: #0d1320;
+  --bg-code-head: #161f30;
+
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --text-inverse: #0b1120;
+
+  --border-subtle: #1f2937;
+  --border-strong: #334155;
+
+  /* Overlays */
+  --bg-backdrop: rgba(2, 6, 23, 0.62);
+  --bg-backdrop-modal: rgba(2, 6, 23, 0.72);
+
+  --accent: #60a5fa;
+  --accent-hover: #93c5fd;
+  --accent-soft: rgba(59, 130, 246, 0.14);
+  --accent-border: rgba(96, 165, 250, 0.5);
+
+  --success: #34d399;
+  --success-soft: rgba(16, 185, 129, 0.13);
+  --success-border: rgba(52, 211, 153, 0.42);
+
+  --danger: #fb7185;
+  --danger-soft: rgba(244, 63, 94, 0.13);
+  --danger-border: rgba(251, 113, 133, 0.42);
+
+  --warn: #fbbf24;
+  --warn-soft: rgba(245, 158, 11, 0.13);
+  --warn-border: rgba(251, 191, 36, 0.45);
+
+  /* Syntax highlighting (Dark) */
+  --tok-keyword: #ff7b72;
+  --tok-builtin: #d2a8ff;
+  --tok-func: #79c0ff;
+  --tok-string: #a5d6ff;
+  --tok-number: #79c0ff;
+  --tok-comment: #8b949e;
+  --tok-operator: #f472b6;
+  --tok-decorator: #ffa657;
+  --tok-blank-bg: rgba(245, 158, 11, 0.18);
+  --tok-blank-fg: #fcd34d;
+  --tok-blank-border: rgba(251, 191, 36, 0.65);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.55);
+
+  /* Optical compensation for light text on dark surfaces */
+  --leading-body: 1.68;
+  --tracking-body: 0.008em;
+}

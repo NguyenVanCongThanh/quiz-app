@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self';">
+  <meta name="description" content="Giao diện ôn tập trắc nghiệm tương tác Lập trình Python &amp; Khoa học Dữ liệu">
+  <title>Ôn tập trắc nghiệm — Python &amp; Khoa học Dữ liệu</title>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <script defer src="data/exams-bundle.js"></script>
+  <script defer src="js/icons.js"></script>
+  <script defer src="js/syntax.js"></script>
+  <script defer src="js/math.js"></script>
+  <script defer src="js/markdown.js"></script>
+  <script defer src="js/data-loader.js"></script>
+  <script defer src="js/store.js"></script>
+  <script defer src="js/filters.js"></script>
+  <script defer src="js/ui-sidebar.js"></script>
+  <script defer src="js/ui-question.js"></script>
+  <script defer src="js/ui-exam.js"></script>
+  <script defer src="js/ui-modals.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Bỏ qua đến nội dung chính</a>
+
+  <div class="app-shell">
+    <header class="topbar" role="banner">
+      <div class="topbar-inner">
+        <div class="topbar-left">
+          <button type="button" id="btn-toggle-drawer" class="icon-btn mobile-only" aria-label="Mở danh sách câu hỏi" aria-controls="sidebar" aria-expanded="false"></button>
+          <div class="brand">
+            <span class="brand-mark" aria-hidden="true" id="brand-icon"></span>
+            <div class="brand-text">
+              <span class="brand-title" id="brand-title">Ôn tập Python &amp; KHDL</span>
+              <span class="brand-subtitle" id="deck-subtitle">122 câu · 10 chương</span>
+            </div>
+          </div>
+          <label class="deck-switcher-wrap is-hidden" id="deck-switcher-wrap" aria-label="Chọn bộ đề">
+            <select id="deck-switcher" class="deck-switcher" aria-label="Chọn bộ đề ôn tập"></select>
+          </label>
+        </div>
+
+        <nav class="mode-switch" aria-label="Chế độ ôn tập">
+          <button type="button" class="mode-btn is-active" id="btn-mode-practice" data-mode="practice" aria-pressed="true">
+            <span class="btn-icon" id="icon-mode-practice"></span>
+            <span>Luyện tập</span>
+          </button>
+          <button type="button" class="mode-btn" id="btn-mode-exam" data-mode="exam" aria-pressed="false">
+            <span class="btn-icon" id="icon-mode-exam"></span>
+            <span>Kiểm tra</span>
+          </button>
+        </nav>
+
+        <div class="topbar-right">
+          <div class="exam-timer-pill is-hidden" id="exam-timer-pill" role="status" aria-live="off"></div>
+          <div class="progress-summary" id="header-stats" aria-live="polite"></div>
+          <button type="button" id="btn-open-info" class="icon-btn" title="Thông tin, Phụ lục &amp; Sao lưu" aria-label="Thông tin, Phụ lục và Sao lưu"></button>
+          <button type="button" id="btn-toggle-theme" class="icon-btn" title="Đổi giao diện Sáng / Tối" aria-label="Đổi giao diện Sáng hoặc Tối"></button>
+        </div>
+      </div>
+      <div class="progress-rail" aria-hidden="true">
+        <div class="progress-fill" id="header-progress-fill"></div>
+      </div>
+    </header>
+
+    <div class="workspace">
+      <div class="sidebar-backdrop" id="sidebar-backdrop" hidden></div>
+
+      <aside class="sidebar" id="sidebar" aria-label="Điều hướng và bộ lọc câu hỏi">
+        <div class="sidebar-mobile-head mobile-only">
+          <strong>Danh sách câu hỏi</strong>
+          <button type="button" id="btn-close-drawer" class="icon-btn" aria-label="Đóng danh sách câu hỏi"></button>
+        </div>
+
+        <div class="sidebar-section" id="sidebar-search-section">
+          <label class="sr-only" for="filter-search">Tìm kiếm câu hỏi</label>
+          <div class="search-field">
+            <span class="search-icon" id="icon-search" aria-hidden="true"></span>
+            <input type="search" id="filter-search" class="input" placeholder="Tìm số câu hoặc từ khóa..." autocomplete="off">
+          </div>
+        </div>
+
+        <div class="sidebar-section" id="sidebar-filters">
+          <div class="filter-row">
+            <label class="filter-label" for="filter-chapter">Chương</label>
+            <select id="filter-chapter" class="select"></select>
+          </div>
+          <div class="filter-grid-2">
+            <div class="filter-row">
+              <label class="filter-label" for="filter-difficulty">Độ khó</label>
+              <select id="filter-difficulty" class="select"></select>
+            </div>
+            <div class="filter-row">
+              <label class="filter-label" for="filter-type">Dạng câu</label>
+              <select id="filter-type" class="select"></select>
+            </div>
+          </div>
+          <div class="filter-row">
+            <label class="filter-label" for="filter-status">Trạng thái</label>
+            <select id="filter-status" class="select"></select>
+          </div>
+          <div class="filter-meta-row">
+            <span class="filter-count" id="filter-count">Hiển thị 0/0 câu</span>
+            <button type="button" class="text-btn is-hidden" id="btn-clear-filters">Xóa bộ lọc</button>
+          </div>
+        </div>
+
+        <div class="sidebar-section sidebar-nav-wrap">
+          <div class="sidebar-nav-header">
+            <span class="filter-label" id="nav-heading">Điều hướng nhanh</span>
+            <button type="button" class="text-btn" id="btn-toggle-group" title="Chuyển kiểu nhóm theo chương hoặc lưới phẳng">Theo chương</button>
+          </div>
+          <div id="question-grid-container" class="question-grid-container" role="region" aria-label="Danh sách câu hỏi"></div>
+          <div class="legend" id="nav-legend"></div>
+        </div>
+
+        <div class="sidebar-footer" id="sidebar-footer"></div>
+      </aside>
+
+      <main id="main-content" class="main-content" tabindex="-1">
+        <div class="mobile-progress-summary" id="mobile-header-stats" aria-live="polite"></div>
+        <div id="view-practice" class="view-container"></div>
+        <div id="view-exam-setup" class="view-container is-hidden"></div>
+        <div id="view-exam-active" class="view-container is-hidden"></div>
+        <div id="view-exam-results" class="view-container is-hidden"></div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Info / Appendix / History / Backup Modal -->
+  <div class="modal-overlay is-hidden" id="info-modal" role="dialog" aria-modal="true" aria-labelledby="info-modal-title">
+    <div class="modal-panel modal-panel-lg">
+      <div class="modal-header">
+        <h2 id="info-modal-title" class="modal-title">Thông tin &amp; Phụ lục</h2>
+        <button type="button" class="icon-btn" id="btn-close-info" aria-label="Đóng hộp thoại"></button>
+      </div>
+      <div class="modal-tabs" role="tablist" aria-label="Nội dung thông tin">
+        <button type="button" class="tab-btn is-active" id="tab-appendix" role="tab" aria-selected="true" aria-controls="info-modal-body" tabindex="0" data-tab="appendix">Phụ lục errata</button>
+        <button type="button" class="tab-btn" id="tab-overview" role="tab" aria-selected="false" aria-controls="info-modal-body" tabindex="-1" data-tab="overview">Tổng quan &amp; Môi trường</button>
+        <button type="button" class="tab-btn" id="tab-history" role="tab" aria-selected="false" aria-controls="info-modal-body" tabindex="-1" data-tab="history">Lịch sử thi</button>
+        <button type="button" class="tab-btn" id="tab-shortcuts" role="tab" aria-selected="false" aria-controls="info-modal-body" tabindex="-1" data-tab="shortcuts">Phím tắt &amp; Sao lưu</button>
+      </div>
+      <div class="modal-body" id="info-modal-body" role="tabpanel" aria-labelledby="tab-appendix" tabindex="0"></div>
+    </div>
+  </div>
+
+  <!-- Custom Confirm Modal (no native alert/confirm) -->
+  <div class="modal-overlay is-hidden" id="confirm-modal" role="dialog" aria-modal="true" aria-labelledby="confirm-modal-title">
+    <div class="modal-panel modal-panel-sm">
+      <div class="modal-header">
+        <h2 id="confirm-modal-title" class="modal-title">Xác nhận</h2>
+      </div>
+      <div class="modal-body" id="confirm-modal-body"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" id="btn-confirm-cancel">Hủy</button>
+        <button type="button" class="btn btn-primary" id="btn-confirm-ok">Xác nhận</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

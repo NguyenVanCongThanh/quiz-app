@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "defaultDeckId": "python-ds-122",
+  "decks": [
+    {
+      "id": "python-ds-122",
+      "title": "BỘ ĐỀ ÔN TẬP TRẮC NGHIỆM (MCQ) — LẬP TRÌNH PYTHON & KHOA HỌC DỮ LIỆU",
+      "shortTitle": "Python & KHDL (122 câu)",
+      "description": "122 câu trắc nghiệm 4 lựa chọn qua 10 chương.",
+      "sourceFile": "exam_practice.md",
+      "file": "data/exams/python-ds-122.json",
+      "contentHash": "c7264a50a1ed",
+      "questionCount": 122,
+      "chapterCount": 10,
+      "codeQuestionCount": 91,
+      "difficultyCounts": {
+        "Nhận biết": 15,
+        "Thông hiểu": 36,
+        "Vận dụng": 52,
+        "Vận dụng nâng cao": 19
+      }
+    }
+  ]
+}
