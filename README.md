@@ -1,6 +1,6 @@
 # Giao diện Ôn tập Trắc nghiệm — Python & Khoa học Dữ liệu
 
-Ứng dụng web tĩnh **không cần backend, không cần cài npm, hoạt động 100% offline** được sinh từ file [exam_practice.md](../exam_practice.md) (122 câu hỏi, 10 chương).
+Ứng dụng web tĩnh **không cần backend, không cần cài npm, hoạt động 100% offline** được sinh từ file [exam_practice.md](../exam_practice.md) (160 câu hỏi, 11 chương — đã bổ sung Chương 11 bám sát `Cheatsheet_PF4DS_v2_fixed.pdf`).
 
 ## Cách chạy trên máy local
 

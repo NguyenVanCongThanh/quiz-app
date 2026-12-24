@@ -518,7 +518,7 @@ def main() -> int:
             {
                 "id": deck_id,
                 "title": deck_data["title"],
-                "shortTitle": "Python & KHDL (122 câu)"
+                "shortTitle": f"Python & KHDL ({len(deck_data['questions'])} câu)"
                 if deck_id == "python-ds-122"
                 else deck_data["title"],
                 "description": deck_data["description"],

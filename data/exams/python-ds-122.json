@@ -2,20 +2,21 @@
   "schemaVersion": 1,
   "id": "python-ds-122",
   "title": "BỘ ĐỀ ÔN TẬP TRẮC NGHIỆM (MCQ) — LẬP TRÌNH PYTHON & KHOA HỌC DỮ LIỆU",
-  "description": "122 câu trắc nghiệm 4 lựa chọn qua 10 chương.",
+  "description": "160 câu trắc nghiệm 4 lựa chọn qua 11 chương.",
   "sourceFile": "exam_practice.md",
-  "contentHash": "c7264a50a1ed",
-  "environment": "Python 3.10+, NumPy 2.x, Pandas 2.x, Matplotlib 3.10, SciPy 1.15, Scikit-Learn 1.7",
+  "contentHash": "541b83d3c2a3",
+  "environment": "Python 3.10+, NumPy 2.x, Pandas 2.x, Matplotlib 3.10, Seaborn 0.13, SciPy 1.15, Scikit-Learn 1.7, PyTorch 2.x",
   "references": [
     "`python-cheat-sheet.pdf` (2 trang): Python Cheat Sheet (For Beginners & Lazy Experts 1/2 & 2/2).",
     "`Quiz1-basic-python.pdf` (12 trang): 40 câu kiểm tra Python cơ bản trên BK-LMS.",
     "`Python_Cheat_Sheets.pdf` (6 trang): DataCamp Cheat Sheets cho NumPy, Pandas Data Wrangling, Matplotlib, Scikit-Learn và sơ đồ chọn thuật toán Scikit-Learn.",
     "`matpltlib_cheatsheet.pdf` (1 trang): Matplotlib 3.10.8 Cheat Sheet (Anatomy, Scales, Colormaps, Locators/Formatters, Events, Animation, Ten Simple Rules).",
-    "`PTDL_TQH.pdf` (14 trang): Đề cương ôn tập Khoa học Dữ liệu & Lập trình Python (Python Core & Class Variable, NumPy Tensor Engine, Pandas & Thống kê suy diễn, Trực quan hóa & Mesh y sinh DICOM, Manifold Learning, AI/FinTech và 50 câu ôn tập)."
+    "`PTDL_TQH.pdf` (14 trang): Đề cương ôn tập Khoa học Dữ liệu & Lập trình Python (Python Core & Class Variable, NumPy Tensor Engine, Pandas & Thống kê suy diễn, Trực quan hóa & Mesh y sinh DICOM, Manifold Learning, AI/FinTech và 50 câu ôn tập).",
+    "`Cheatsheet_PF4DS_v2_fixed.pdf` (2 trang): Cheatsheet PF4DS – Nền tảng lập trình cho AI (Python cho AI, OOP cho PyTorch, NumPy nâng cao, PyTorch Tensor/Autograd/GPU, Pandas/Pipeline chống rò rỉ, NLP & Audio, Seaborn, Bản đồ ML, Mô hình tuyến tính, Naive Bayes, KNN/SVM/Kernel, Cây quyết định & Ensemble, Metrics nâng cao & Deep Learning cơ bản)."
   ],
   "notes": {
-    "overviewMarkdown": "**Mục tiêu:** Rèn luyện khả năng **đọc, hiểu, truy vết, phân tích lỗi và dự đoán kết quả thực thi mã nguồn** dựa trên toàn bộ 5 tài liệu PDF cheatsheet và đề cương trong bộ tài liệu môn học. Toàn bộ **122 câu hỏi** đều là trắc nghiệm 4 lựa chọn (A, B, C, D) với **duy nhất 1 đáp án đúng**. Đáp án và giải thích chi tiết được **tách riêng hoàn toàn ở cuối tài liệu** để bạn có thể tự làm bài trước.",
-    "studyTipMarkdown": "**Gợi ý ôn tập:** Hãy chuẩn bị giấy nháp để tự truy vết từng dòng lệnh, ghi lại đáp án vào bảng nháp cá nhân từ Câu 1 đến Câu 122, sau đó mới đối chiếu với **Bảng đáp án nhanh** và **Giải thích chi tiết** ở cuối tài liệu."
+    "overviewMarkdown": "**Mục tiêu:** Rèn luyện khả năng **đọc, hiểu, truy vết, phân tích lỗi và dự đoán kết quả thực thi mã nguồn** dựa trên toàn bộ 6 tài liệu PDF cheatsheet và đề cương trong bộ tài liệu môn học (bao gồm `Cheatsheet_PF4DS_v2_fixed.pdf`). Toàn bộ **160 câu hỏi** đều là trắc nghiệm 4 lựa chọn (A, B, C, D) với **duy nhất 1 đáp án đúng**. Đáp án và giải thích chi tiết được **tách riêng hoàn toàn ở cuối tài liệu** để bạn có thể tự làm bài trước.",
+    "studyTipMarkdown": "**Gợi ý ôn tập:** Hãy chuẩn bị giấy nháp để tự truy vết từng dòng lệnh, ghi lại đáp án vào bảng nháp cá nhân từ Câu 1 đến Câu 160, sau đó mới đối chiếu với **Bảng đáp án nhanh** và **Giải thích chi tiết** ở cuối tài liệu."
   },
   "chapters": [
     {
@@ -77,6 +78,12 @@
       "number": 10,
       "title": "Manifold Learning & Ứng dụng AI/FinTech/IoT",
       "shortTitle": "Manifold Learning & Ứng dụng AI/FinTech/IoT"
+    },
+    {
+      "id": "ch-11",
+      "number": 11,
+      "title": "Bổ sung PF4DS v2 — Python cho AI, OOP/PyTorch, NLP/Audio, ML nâng cao & Deep Learning",
+      "shortTitle": "Bổ sung PF4DS v2"
     }
   ],
   "questions": [
@@ -4897,6 +4904,1484 @@
         "rawMarkdown": "  - Tổng hợp chính xác các câu hỏi ứng dụng (Q5, Q18, Q50) trong `PTDL_TQH.pdf`: kết hợp thời tiết cho bài toán dự báo điện phi tuyến; hiệu chỉnh threshold theo độ ẩm cho cảm biến bãi đỗ xe; dùng `Occupancy` + `Flow` nhận diện tắc nghẽn và điểm tới hạn giao thông.\n  - *Loại trừ:* **B** xóa ngày mưa làm mất dữ liệu thực tế cần xử lý; **C** sai lý do; **D** sai mục đích phân tích `Occupancy`/`Flow`."
       },
       "contentHash": "e56f54c30a78"
+    },
+    {
+      "id": "python-ds-122-q123",
+      "number": 123,
+      "chapterId": "ch-11",
+      "difficulty": "Nhận biết",
+      "type": "Conceptual",
+      "hasCode": false,
+      "codeLanguages": [],
+      "hasMath": false,
+      "hasTable": false,
+      "stemMarkdown": "Theo cheatsheet PF4DS v2 (mục *Python cho AI*), phát biểu nào sau đây **đúng** về cấu trúc mẫu dữ liệu, `type hint` và cách xử lý lỗi/đọc `traceback`?",
+      "options": [
+        {
+          "key": "A",
+          "markdown": "`metadata` (như `id`, `split`, nguồn dữ liệu) luôn bắt buộc phải đưa vào làm đặc trưng đầu vào (`input`) của mô hình."
+        },
+        {
+          "key": "B",
+          "markdown": "Nên bọc toàn bộ chương trình trong `except Exception: pass` để đảm bảo pipeline huấn luyện không bao giờ dừng giữa chừng."
+        },
+        {
+          "key": "C",
+          "markdown": "Cần phân biệt `input` (mô hình thấy), `target` (cần dự đoán) và `metadata` (không nhất thiết là input); `type hint` giúp ghi rõ kiểu đầu vào/đầu ra; khi đọc `traceback`, nên đọc từ dòng cuối trước rồi lần lên frame của code mình để sửa nguyên nhân gốc."
+        },
+        {
+          "key": "D",
+          "markdown": "Cố định `seed` cùng config và version thư viện luôn đảm bảo kết quả tất định tuyệt đối 100% trên mọi loại phần cứng (CPU/GPU)."
+        }
+      ],
+      "answer": "C",
+      "explanation": {
+        "note": null,
+        "summaryMarkdown": "- Phân tách rõ `input`, `target`, `metadata` (không phải lúc nào `metadata` cũng là input); `type hint` làm rõ giao diện hàm; khi debug đọc `traceback` từ dòng cuối lên frame của code mình rồi tái hiện tối thiểu để sửa lỗi gốc.",
+        "eliminationMarkdown": "**A** đưa `metadata` (như `id`/`split`) vào input dễ gây rò rỉ/overfit; **B** `except Exception: pass` che giấu bug; **D** cố định `seed` không đảm bảo tất định tuyệt đối trên mọi phần cứng GPU/CPU.",
+        "rawMarkdown": "  - Phân tách rõ `input`, `target`, `metadata` (không phải lúc nào `metadata` cũng là input); `type hint` làm rõ giao diện hàm; khi debug đọc `traceback` từ dòng cuối lên frame của code mình rồi tái hiện tối thiểu để sửa lỗi gốc.\n  - *Loại trừ:* **A** đưa `metadata` (như `id`/`split`) vào input dễ gây rò rỉ/overfit; **B** `except Exception: pass` che giấu bug; **D** cố định `seed` không đảm bảo tất định tuyệt đối trên mọi phần cứng GPU/CPU."
+      },
+      "contentHash": "33251f610bed"
+    },
+    {
+      "id": "python-ds-122-q124",
+      "number": 124,
+      "chapterId": "ch-11",
+      "difficulty": "Thông hiểu",
+      "type": "Predict the output",
+      "hasCode": true,
+      "codeLanguages": [
+        "python"
+      ],
+      "hasMath": false,
+      "hasTable": false,
+      "stemMarkdown": "Kết quả in ra màn hình của đoạn mã sau là gì?\n\n```python\nimport copy\n\na = [[1, 2], [3, 4]]\ns = copy.copy(a)\nd = copy.deepcopy(a)\n\ns[0].append(9)\nd[1].append(8)\n\nprint(a)\nprint(s)\nprint(d)\n```",
+      "options": [
+        {
+          "key": "A",
+          "markdown": "`[[1, 2], [3, 4]]`, `[[1, 2, 9], [3, 4]]`, `[[1, 2], [3, 4, 8]]`"
+        },
+        {
+          "key": "B",
+          "markdown": "`[[1, 2, 9], [3, 4]]`, `[[1, 2, 9], [3, 4]]`, `[[1, 2], [3, 4, 8]]`"
+        },
+        {
+          "key": "C",
+          "markdown": "`[[1, 2, 9], [3, 4, 8]]`, `[[1, 2, 9], [3, 4, 8]]`, `[[1, 2, 9], [3, 4, 8]]`"
+        },
+        {
+          "key": "D",
+          "markdown": "`[[1, 2], [3, 4, 8]]`, `[[1, 2, 9], [3, 4]]`, `[[1, 2], [3, 4, 8]]`"
+        }
+      ],
+      "answer": "B",
+      "explanation": {
+        "note": null,
+        "summaryMarkdown": "- `copy.copy(a)` (shallow copy) chỉ tạo list ngoài mới, còn các list con `[1, 2]` và `[3, 4]` vẫn **dùng chung tham chiếu** với `a` → `s[0].append(9)` làm đổi cả `a[0]` lẫn `s[0]`.\n- `copy.deepcopy(a)` sao chép đệ quy cả list con → `d[1].append(8)` chỉ tác động riêng lên `d`.",
+        "eliminationMarkdown": "**A** nhầm shallow copy không chia sẻ list con; **C** nhầm `deepcopy` cũng chia sẻ tham chiếu; **D** đảo chiều tác động của `s` và `d`.",
+        "rawMarkdown": "  - `copy.copy(a)` (shallow copy) chỉ tạo list ngoài mới, còn các list con `[1, 2]` và `[3, 4]` vẫn **dùng chung tham chiếu** với `a` → `s[0].append(9)` làm đổi cả `a[0]` lẫn `s[0]`.\n  - `copy.deepcopy(a)` sao chép đệ quy cả list con → `d[1].append(8)` chỉ tác động riêng lên `d`.\n  - *Loại trừ:* **A** nhầm shallow copy không chia sẻ list con; **C** nhầm `deepcopy` cũng chia sẻ tham chiếu; **D** đảo chiều tác động của `s` và `d`."
+      },
+      "contentHash": "90575788ca8f"
+    },
+    {
+      "id": "python-ds-122-q125",
+      "number": 125,
+      "chapterId": "ch-11",
+      "difficulty": "Thông hiểu",
+      "type": "Code tracing",
+      "hasCode": true,
+      "codeLanguages": [
+        "python"
+      ],
+      "hasMath": false,
+      "hasTable": false,
+      "stemMarkdown": "Xét đoạn mã sử dụng generator (`yield`) sau đây:\n\n```python\ndef gen():\n    for i in range(2):\n        yield i * 10\n\ng = gen()\nprint(list(g), list(g))\n\ng2 = gen()\nprint(next(g2), next(g2))\nnext(g2)\n```\n\nĐiều gì xảy ra khi thực thi toàn bộ đoạn mã?",
+      "options": [
+        {
+          "key": "A",
+          "markdown": "In `[0, 10] [0, 10]`, sau đó `0 10`, cuối cùng trả về `None`."
+        },
+        {
+          "key": "B",
+          "markdown": "In `[0, 10] []`, sau đó `0 10`, cuối cùng quay lại từ đầu in `0`."
+        },
+        {
+          "key": "C",
+          "markdown": "Lỗi `TypeError` ngay tại dòng `list(g)` vì generator không phải là iterable."
+        },
+        {
+          "key": "D",
+          "markdown": "In `[0, 10] []`, sau đó `0 10`, và lệnh `next(g2)` cuối cùng ném ngoại lệ `StopIteration`."
+        }
+      ],
+      "answer": "D",
+      "explanation": {
+        "note": null,
+        "summaryMarkdown": "- Generator là **iterator lazy**, chỉ duyệt được **một lần**. `list(g)` đầu tiên tiêu thụ hết phần tử (`[0, 10]`), lần `list(g)` thứ hai trả `[]`.\n- Với `g2`, hai lệnh `next(g2)` trả `0` và `10`; lệnh `next(g2)` thứ ba khi đã hết phần tử ném `StopIteration`.",
+        "eliminationMarkdown": "**A**, **B** nhầm iterator tự reset hoặc trả `None`; **C** generator hoàn toàn là iterable/iterator.",
+        "rawMarkdown": "  - Generator là **iterator lazy**, chỉ duyệt được **một lần**. `list(g)` đầu tiên tiêu thụ hết phần tử (`[0, 10]`), lần `list(g)` thứ hai trả `[]`.\n  - Với `g2`, hai lệnh `next(g2)` trả `0` và `10`; lệnh `next(g2)` thứ ba khi đã hết phần tử ném `StopIteration`.\n  - *Loại trừ:* **A**, **B** nhầm iterator tự reset hoặc trả `None`; **C** generator hoàn toàn là iterable/iterator."
+      },
+      "contentHash": "10c61f223ca3"
+    },
+    {
+      "id": "python-ds-122-q126",
+      "number": 126,
+      "chapterId": "ch-11",
+      "difficulty": "Nhận biết",
+      "type": "Predict the output",
+      "hasCode": true,
+      "codeLanguages": [
+        "python"
+      ],
+      "hasMath": false,
+      "hasTable": false,
+      "stemMarkdown": "Đoạn mã kết hợp `zip()`, `enumerate()` và list comprehension dưới đây in ra kết quả nào?\n\n```python\nxs = [10, 20, 30, 40]\nys = ['a', 'b']\nres = [(i, x, y) for i, (x, y) in enumerate(zip(xs, ys)) if x >= 15]\nprint(res)\n```",
+      "options": [
+        {
+          "key": "A",
+          "markdown": "`[(1, 20, 'b')]`"
+        },
+        {
+          "key": "B",
+          "markdown": "`[(1, 20, 'b'), (2, 30, None), (3, 40, None)]`"
+        },
+        {
+          "key": "C",
+          "markdown": "`[(0, 10, 'a'), (1, 20, 'b')]`"
+        },
+        {
+          "key": "D",
+          "markdown": "Lỗi `ValueError` vì `xs` và `ys` khác độ dài."
+        }
+      ],
+      "answer": "A",
+      "explanation": {
+        "note": null,
+        "summaryMarkdown": "- `zip(xs, ys)` **dừng ở dãy ngắn nhất** → chỉ ghép `[(10, 'a'), (20, 'b')]`. `enumerate(...)` đánh chỉ số `0, 1`. Lọc `x >= 15` chỉ giữ `(1, 20, 'b')`.",
+        "eliminationMarkdown": "**B** `zip` mặc định không đệm `None` (cần `itertools.zip_longest`); **C** quên điều kiện `x >= 15`; **D** `zip` mặc định không báo lỗi khác độ dài.",
+        "rawMarkdown": "  - `zip(xs, ys)` **dừng ở dãy ngắn nhất** → chỉ ghép `[(10, 'a'), (20, 'b')]`. `enumerate(...)` đánh chỉ số `0, 1`. Lọc `x >= 15` chỉ giữ `(1, 20, 'b')`.\n  - *Loại trừ:* **B** `zip` mặc định không đệm `None` (cần `itertools.zip_longest`); **C** quên điều kiện `x >= 15`; **D** `zip` mặc định không báo lỗi khác độ dài."
+      },
+      "contentHash": "99e539888b08"
+    },
+    {
+      "id": "python-ds-122-q127",
+      "number": 127,
+      "chapterId": "ch-11",
+      "difficulty": "Nhận biết",
+      "type": "Conceptual",
+      "hasCode": false,
+      "codeLanguages": [],
+      "hasMath": false,
+      "hasTable": false,
+      "stemMarkdown": "Trong thiết kế OOP cho PyTorch, phát biểu nào mô tả **đúng** về *duck typing*, quan hệ `is-a` (kế thừa) và `has-a` (hợp thành / composition)?",
+      "options": [
+        {
+          "key": "A",
+          "markdown": "Python ép kiểu cứng dựa trên cây kế thừa nên hai class không cùng lớp cha không thể dùng thay thế nhau."
+        },
+        {
+          "key": "B",
+          "markdown": "*Duck typing* kiểm tra hành vi (có method cần thiết hay không) thay vì ép kiểu cứng; dùng kế thừa (`is-a`) khi framework yêu cầu (vd: lớp con của `nn.Module`), và ưu tiên hợp thành (`has-a`, vd: `Dataset` chứa một `transform`) cho các phần có thể thay thế."
+        },
+        {
+          "key": "C",
+          "markdown": "Nên kế thừa đa tầng thay vì hợp thành trong mọi tình huống để code khó thay đổi transform hơn."
+        },
+        {
+          "key": "D",
+          "markdown": "`Dataset` chứa một `transform` là quan hệ `is-a`, còn lớp con kế thừa `nn.Module` là quan hệ `has-a`."
+        }
+      ],
+      "answer": "B",
+      "explanation": {
+        "note": null,
+        "summaryMarkdown": "- *Duck typing*: chỉ cần object có đủ method/hành vi cần dùng. Kế thừa (`is-a`) dùng khi framework yêu cầu (`nn.Module`, `Dataset`); hợp thành (`has-a`) linh hoạt hơn cho thành phần thay thế được như `transform`.",
+        "eliminationMarkdown": "**A** ngược bản chất Python; **C** ưu tiên hợp thành thay vì kế thừa sâu; **D** đảo ngược `is-a` và `has-a`.",
+        "rawMarkdown": "  - *Duck typing*: chỉ cần object có đủ method/hành vi cần dùng. Kế thừa (`is-a`) dùng khi framework yêu cầu (`nn.Module`, `Dataset`); hợp thành (`has-a`) linh hoạt hơn cho thành phần thay thế được như `transform`.\n  - *Loại trừ:* **A** ngược bản chất Python; **C** ưu tiên hợp thành thay vì kế thừa sâu; **D** đảo ngược `is-a` và `has-a`."
+      },
+      "contentHash": "5dfa8461e3aa"
+    },
+    {
+      "id": "python-ds-122-q128",
+      "number": 128,
+      "chapterId": "ch-11",
+      "difficulty": "Thông hiểu",
+      "type": "Complete the code",
+      "hasCode": false,
+      "codeLanguages": [],
+      "hasMath": false,
+      "hasTable": false,
+      "stemMarkdown": "Để xây dựng một **map-style `Dataset`** tùy chỉnh trong PyTorch tương thích với `DataLoader(ds, batch_size=32, shuffle=True)`, hai special method bắt buộc cần cài đặt là gì?",
+      "options": [
+        {
+          "key": "A",
+          "markdown": "`__init__` và `__iter__`"
+        },
+        {
+          "key": "B",
+          "markdown": "`__call__` và `__repr__`"
+        },
+        {
+          "key": "C",
+          "markdown": "`__len__` và `__getitem__`"
+        },
+        {
+          "key": "D",
+          "markdown": "`__enter__` và `__exit__`"
+        }
+      ],
+      "answer": "C",
+      "explanation": {
+        "note": null,
+        "summaryMarkdown": "- Map-style `Dataset` trong PyTorch bắt buộc cài `__len__` (trả số lượng mẫu) và `__getitem__(i)` (trả mẫu thứ `i` cùng cấu trúc). Iterable-style `Dataset` mới dùng `__iter__`.",
+        "eliminationMarkdown": "**A** dành cho iterable-style; **B** `__call__` dùng cho `nn.Module`/callable, `__repr__` dùng để debug; **D** dùng cho context manager (`with`).",
+        "rawMarkdown": "  - Map-style `Dataset` trong PyTorch bắt buộc cài `__len__` (trả số lượng mẫu) và `__getitem__(i)` (trả mẫu thứ `i` cùng cấu trúc). Iterable-style `Dataset` mới dùng `__iter__`.\n  - *Loại trừ:* **A** dành cho iterable-style; **B** `__call__` dùng cho `nn.Module`/callable, `__repr__` dùng để debug; **D** dùng cho context manager (`with`)."
+      },
+      "contentHash": "8aaa7e9b26cb"
+    },
+    {
+      "id": "python-ds-122-q129",
+      "number": 129,
+      "chapterId": "ch-11",
+      "difficulty": "Vận dụng",
+      "type": "Find the bug",
+      "hasCode": true,
+      "codeLanguages": [
+        "python"
+      ],
+      "hasMath": false,
+      "hasTable": false,
+      "stemMarkdown": "Quan sát hai cách khai báo tầng con trong `nn.Module` dưới đây:\n\n```python\nimport torch.nn as nn\n\nclass BadNet(nn.Module):\n    def __init__(self):\n        super().__init__()\n        self.layers = [nn.Linear(4, 4), nn.Linear(4, 2)]\n\nclass GoodNet(nn.Module):\n    def __init__(self):\n        super().__init__()\n        self.layers = nn.ModuleList([nn.Linear(4, 4), nn.Linear(4, 2)])\n\nprint(len(list(BadNet().parameters())), len(list(GoodNet().parameters())))\n```\n\nKết quả in ra là gì và vì sao?",
+      "options": [
+        {
+          "key": "A",
+          "markdown": "`4 4` vì `list` thường vẫn được PyTorch tự quét và đăng ký mọi `nn.Linear`."
+        },
+        {
+          "key": "B",
+          "markdown": "`2 4` vì `BadNet` chỉ đăng ký được `weight` mà bỏ qua `bias`."
+        },
+        {
+          "key": "C",
+          "markdown": "Lỗi `AttributeError` vì `nn.Module` không cho phép gán `list` làm thuộc tính."
+        },
+        {
+          "key": "D",
+          "markdown": "`0 4` vì layer nằm trong `list` Python thường không được `nn.Module` đăng ký tham số; phải dùng `nn.ModuleList` (hoặc `nn.Sequential` / `nn.ModuleDict`)."
+        }
+      ],
+      "answer": "D",
+      "explanation": {
+        "note": null,
+        "summaryMarkdown": "- `nn.Module` chỉ tự động đăng ký tham số của layer con gán trực tiếp hoặc đặt trong `nn.ModuleList`, `nn.Sequential`, `nn.ModuleDict`. Đặt trong `list` Python thường làm `BadNet().parameters()` rỗng (`0` tensor tham số), còn `GoodNet` đăng ký đủ `4` tensor (`weight` và `bias` của 2 lớp `Linear`).",
+        "eliminationMarkdown": "**A**, **B** nhầm `list` thường được đăng ký một phần hoặc toàn bộ; **C** Python vẫn cho phép gán `list` bình thường nên lỗi này rất âm thầm.",
+        "rawMarkdown": "  - `nn.Module` chỉ tự động đăng ký tham số của layer con gán trực tiếp hoặc đặt trong `nn.ModuleList`, `nn.Sequential`, `nn.ModuleDict`. Đặt trong `list` Python thường làm `BadNet().parameters()` rỗng (`0` tensor tham số), còn `GoodNet` đăng ký đủ `4` tensor (`weight` và `bias` của 2 lớp `Linear`).\n  - *Loại trừ:* **A**, **B** nhầm `list` thường được đăng ký một phần hoặc toàn bộ; **C** Python vẫn cho phép gán `list` bình thường nên lỗi này rất âm thầm."
+      },
+      "contentHash": "5c69106c46cd"
+    },
+    {
+      "id": "python-ds-122-q130",
+      "number": 130,
+      "chapterId": "ch-11",
+      "difficulty": "Thông hiểu",
+      "type": "Compare implementations",
+      "hasCode": false,
+      "codeLanguages": [],
+      "hasMath": false,
+      "hasTable": false,
+      "stemMarkdown": "Giả sử `model` là một instance của lớp con `nn.Module`. Khẳng định nào sau đây là **chính xác** khi so sánh `model(x)` và `model.forward(x)`?",
+      "options": [
+        {
+          "key": "A",
+          "markdown": "Nên gọi `model(x)` vì nó kích hoạt special method `__call__`, giúp chạy các hook đã đăng ký cùng `forward(x)`; gọi trực tiếp `model.forward(x)` sẽ bỏ qua hook."
+        },
+        {
+          "key": "B",
+          "markdown": "Hai cách gọi hoàn toàn giống hệt nhau trong mọi trường hợp, nhưng `model.forward(x)` chạy hook đầy đủ hơn."
+        },
+        {
+          "key": "C",
+          "markdown": "Gọi `model(x)` sẽ làm mất gradient trong `autograd` nên bắt buộc gọi `model.forward(x)` khi huấn luyện."
+        },
+        {
+          "key": "D",
+          "markdown": "`model.__repr__()` là hàm được gọi tự động mỗi khi thực thi `model(x)`."
+        }
+      ],
+      "answer": "A",
+      "explanation": {
+        "note": null,
+        "summaryMarkdown": "- `model(x)` đi qua `nn.Module.__call__`, thực thi đầy đủ pre/post hook rồi mới gọi `forward(x)`. Gọi thẳng `model.forward(x)` sẽ bỏ qua hook.",
+        "eliminationMarkdown": "**B** sai thứ tự hook; **C** `model(x)` giữ nguyên autograd bình thường; **D** `__repr__` chỉ trả chuỗi mô tả object.",
+        "rawMarkdown": "  - `model(x)` đi qua `nn.Module.__call__`, thực thi đầy đủ pre/post hook rồi mới gọi `forward(x)`. Gọi thẳng `model.forward(x)` sẽ bỏ qua hook.\n  - *Loại trừ:* **B** sai thứ tự hook; **C** `model(x)` giữ nguyên autograd bình thường; **D** `__repr__` chỉ trả chuỗi mô tả object."
+      },
+      "contentHash": "f6227f209ea1"
+    },
+    {
+      "id": "python-ds-122-q131",
+      "number": 131,
+      "chapterId": "ch-11",
+      "difficulty": "Vận dụng",
+      "type": "Predict the output",
+      "hasCode": true,
+      "codeLanguages": [
+        "python"
+      ],
+      "hasMath": false,
+      "hasTable": false,
+      "stemMarkdown": "Cho mảng ảnh NumPy theo chuẩn `H×W×C`, kết quả in ra của đoạn mã sau là gì?\n\n```python\nimport numpy as np\n\nimg = np.arange(2 * 3 * 4).reshape(2, 3, 4)\nt_img = np.moveaxis(img, -1, 0)\nc_img = np.ascontiguousarray(t_img)\n\nprint(img.shape, img.flags['C_CONTIGUOUS'])\nprint(t_img.shape, t_img.flags['C_CONTIGUOUS'])\nprint(c_img.flags['C_CONTIGUOUS'])\n```",
+      "options": [
+        {
+          "key": "A",
+          "markdown": "`(2, 3, 4) True`, `(4, 2, 3) True`, `True`"
+        },
+        {
+          "key": "B",
+          "markdown": "`(2, 3, 4) True`, `(4, 2, 3) False`, `True`"
+        },
+        {
+          "key": "C",
+          "markdown": "`(2, 3, 4) False`, `(3, 4, 2) False`, `True`"
+        },
+        {
+          "key": "D",
+          "markdown": "`(2, 3, 4) True`, `(4, 2, 3) False`, `False`"
+        }
+      ],
+      "answer": "B",
+      "explanation": {
+        "note": null,
+        "summaryMarkdown": "- `img` tạo từ `reshape` mặc định C-order nên `flags['C_CONTIGUOUS'] == True`. `np.moveaxis(img, -1, 0)` chỉ đổi view/stride sang shape `(4, 2, 3)` nên không còn liên tiếp trong RAM (`False`). `np.ascontiguousarray(t_img)` sắp xếp lại bộ nhớ thành C-contiguous (`True`).",
+        "eliminationMarkdown": "**A** nhầm `moveaxis` luôn giữ C-contiguous; **C** sai shape và cờ ban đầu; **D** quên tác dụng của `ascontiguousarray`.",
+        "rawMarkdown": "  - `img` tạo từ `reshape` mặc định C-order nên `flags['C_CONTIGUOUS'] == True`. `np.moveaxis(img, -1, 0)` chỉ đổi view/stride sang shape `(4, 2, 3)` nên không còn liên tiếp trong RAM (`False`). `np.ascontiguousarray(t_img)` sắp xếp lại bộ nhớ thành C-contiguous (`True`).\n  - *Loại trừ:* **A** nhầm `moveaxis` luôn giữ C-contiguous; **C** sai shape và cờ ban đầu; **D** quên tác dụng của `ascontiguousarray`."
+      },
+      "contentHash": "62fc6e86b638"
+    },
+    {
+      "id": "python-ds-122-q132",
+      "number": 132,
+      "chapterId": "ch-11",
+      "difficulty": "Vận dụng",
+      "type": "Predict the output",
+      "hasCode": true,
+      "codeLanguages": [
+        "python"
+      ],
+      "hasMath": false,
+      "hasTable": false,
+      "stemMarkdown": "Kết quả in ra của đoạn mã kiểm tra bộ nhớ NumPy dưới đây là gì?\n\n```python\nimport numpy as np\n\na = np.arange(12).reshape(3, 4)\nv = a[:, 1:3]\nv[0, 0] = 99\nc = a[a > 5]\nc[0] = -1\n\nprint(a[0, 1], np.shares_memory(a, v), np.shares_memory(a, c))\n```",
+      "options": [
+        {
+          "key": "A",
+          "markdown": "`1 True True`"
+        },
+        {
+          "key": "B",
+          "markdown": "`99 False False`"
+        },
+        {
+          "key": "C",
+          "markdown": "`99 True False`"
+        },
+        {
+          "key": "D",
+          "markdown": "`1 False True`"
+        }
+      ],
+      "answer": "C",
+      "explanation": {
+        "note": null,
+        "summaryMarkdown": "- Basic slicing `a[:, 1:3]` trả **view** dùng chung RAM (`shares_memory == True`), nên gán `v[0, 0] = 99` đổi trực tiếp `a[0, 1]` thành `99`.\n- Boolean mask `a[a > 5]` trả **copy** độc lập (`shares_memory == False`), nên gán `c[0] = -1` không ảnh hưởng `a`.",
+        "eliminationMarkdown": "**A**, **B**, **D** nhầm lẫn giữa view (basic slicing) và copy (boolean indexing).",
+        "rawMarkdown": "  - Basic slicing `a[:, 1:3]` trả **view** dùng chung RAM (`shares_memory == True`), nên gán `v[0, 0] = 99` đổi trực tiếp `a[0, 1]` thành `99`.\n  - Boolean mask `a[a > 5]` trả **copy** độc lập (`shares_memory == False`), nên gán `c[0] = -1` không ảnh hưởng `a`.\n  - *Loại trừ:* **A**, **B**, **D** nhầm lẫn giữa view (basic slicing) và copy (boolean indexing)."
+      },
+      "contentHash": "df9048866356"
+    },
+    {
+      "id": "python-ds-122-q133",
+      "number": 133,
+      "chapterId": "ch-11",
+      "difficulty": "Vận dụng",
+      "type": "Predict the output",
+      "hasCode": true,
+      "codeLanguages": [
+        "python"
+      ],
+      "hasMath": false,
+      "hasTable": false,
+      "stemMarkdown": "Với mảng NumPy mặc định C-order (theo hàng) sau đây, giá trị của `itemsize`, `nbytes` và `strides` lần lượt là bao nhiêu?\n\n```python\nimport numpy as np\n\nx = np.zeros((3, 5), dtype=np.float32)\nprint(x.itemsize, x.nbytes, x.strides)\n```",
+      "options": [
+        {
+          "key": "A",
+          "markdown": "`4 60 (20, 4)`"
+        },
+        {
+          "key": "B",
+          "markdown": "`8 120 (40, 8)`"
+        },
+        {
+          "key": "C",
+          "markdown": "`4 60 (4, 12)`"
+        },
+        {
+          "key": "D",
+          "markdown": "`4 15 (5, 1)`"
+        }
+      ],
+      "answer": "A",
+      "explanation": {
+        "note": null,
+        "summaryMarkdown": "- `float32` chiếm `4` byte/phần tử (`itemsize = 4`). Mảng `(3, 5)` có `15` phần tử → `nbytes = 15 * 4 = 60`. C-order theo hàng: nhảy 1 cột hết `4` byte, nhảy 1 hàng (5 cột) hết `5 * 4 = 20` byte → `strides = (20, 4)`.",
+        "eliminationMarkdown": "**B** nhầm `float64` (8 byte); **C** nhầm thứ tự Fortran (theo cột); **D** quên nhân `itemsize = 4`.",
+        "rawMarkdown": "  - `float32` chiếm `4` byte/phần tử (`itemsize = 4`). Mảng `(3, 5)` có `15` phần tử → `nbytes = 15 * 4 = 60`. C-order theo hàng: nhảy 1 cột hết `4` byte, nhảy 1 hàng (5 cột) hết `5 * 4 = 20` byte → `strides = (20, 4)`.\n  - *Loại trừ:* **B** nhầm `float64` (8 byte); **C** nhầm thứ tự Fortran (theo cột); **D** quên nhân `itemsize = 4`."
+      },
+      "contentHash": "53aa9ff3a5fc"
+    },
+    {
+      "id": "python-ds-122-q134",
+      "number": 134,
+      "chapterId": "ch-11",
+      "difficulty": "Vận dụng",
+      "type": "Code analysis",
+      "hasCode": true,
+      "codeLanguages": [
+        "python"
+      ],
+      "hasMath": false,
+      "hasTable": false,
+      "stemMarkdown": "Xét đoạn mã PyTorch sau đây:\n\n```python\nimport torch\n\nt = torch.arange(6).reshape(2, 3)\np = t.permute(1, 0)\n```\n\nPhát biểu nào sau đây là **đúng**?",
+      "options": [
+        {
+          "key": "A",
+          "markdown": "`p.is_contiguous()` là `True`, nên `p.view(-1)` và `p.reshape(-1)` đều hoạt động giống nhau."
+        },
+        {
+          "key": "B",
+          "markdown": "`p.permute(1, 0)` tự động cấp phát lại bộ nhớ mới theo đúng thứ tự hàng nên `p` không còn dùng chung storage với `t`."
+        },
+        {
+          "key": "C",
+          "markdown": "Nhãn lớp trong `CrossEntropyLoss` bắt buộc có `dtype=torch.float32` và `requires_grad=True`."
+        },
+        {
+          "key": "D",
+          "markdown": "`p.is_contiguous()` là `False` do `permute` chỉ đổi `stride`; gọi `p.view(-1)` trực tiếp sẽ báo `RuntimeError`, cần dùng `p.contiguous().view(-1)` hoặc `p.reshape(-1)` (cả hai đều cho `[0, 3, 1, 4, 2, 5]`)."
+        }
+      ],
+      "answer": "D",
+      "explanation": {
+        "note": null,
+        "summaryMarkdown": "- `permute(1, 0)` chỉ đổi stride, vẫn dùng chung storage với `t`, khiến `p.is_contiguous()` thành `False`. `view(-1)` đòi hỏi tensor contiguous nên báo `RuntimeError`; cần gọi `p.contiguous().view(-1)` hoặc `p.reshape(-1)` (tự copy nếu cần), đều cho `[0, 3, 1, 4, 2, 5]`.",
+        "eliminationMarkdown": "**A** sai giá trị `is_contiguous()`; **B** `permute` không copy bộ nhớ; **C** nhãn lớp của `CrossEntropyLoss` phải là `int64` (`long`) và không có `grad`.",
+        "rawMarkdown": "  - `permute(1, 0)` chỉ đổi stride, vẫn dùng chung storage với `t`, khiến `p.is_contiguous()` thành `False`. `view(-1)` đòi hỏi tensor contiguous nên báo `RuntimeError`; cần gọi `p.contiguous().view(-1)` hoặc `p.reshape(-1)` (tự copy nếu cần), đều cho `[0, 3, 1, 4, 2, 5]`.\n  - *Loại trừ:* **A** sai giá trị `is_contiguous()`; **B** `permute` không copy bộ nhớ; **C** nhãn lớp của `CrossEntropyLoss` phải là `int64` (`long`) và không có `grad`."
+      },
+      "contentHash": "49fbabedacde"
+    },
+    {
+      "id": "python-ds-122-q135",
+      "number": 135,
+      "chapterId": "ch-11",
+      "difficulty": "Thông hiểu",
+      "type": "Predict the output",
+      "hasCode": true,
+      "codeLanguages": [
+        "python"
+      ],
+      "hasMath": false,
+      "hasTable": false,
+      "stemMarkdown": "Xét cầu nối giữa NumPy và PyTorch trên CPU dưới đây:\n\n```python\nimport numpy as np\nimport torch\n\nna = np.array([1.0, 2.0, 3.0], dtype=np.float32)\ntt = torch.from_numpy(na)\ntt[1] = 99.0\nprint(na.tolist())\n```\n\nKết quả in ra là gì, và nếu `t` đang nằm trên **GPU (`cuda`)**, cách chuyển an toàn sang bản sao NumPy độc lập là gì?",
+      "options": [
+        {
+          "key": "A",
+          "markdown": "`[1.0, 2.0, 3.0]`; dùng `t.numpy()` trực tiếp."
+        },
+        {
+          "key": "B",
+          "markdown": "`[1.0, 99.0, 3.0]`; dùng `t.numpy().copy()`."
+        },
+        {
+          "key": "C",
+          "markdown": "`[1.0, 99.0, 3.0]`; dùng `t.detach().cpu().numpy().copy()`."
+        },
+        {
+          "key": "D",
+          "markdown": "Lỗi `TypeError` vì tensor PyTorch không được phép sửa phần tử từ `from_numpy`."
+        }
+      ],
+      "answer": "C",
+      "explanation": {
+        "note": null,
+        "summaryMarkdown": "- Trên CPU, `torch.from_numpy(na)` dùng chung bộ nhớ với `na`, nên `tt[1] = 99.0` sửa trực tiếp `na` thành `[1.0, 99.0, 3.0]`. Khi tensor đang trên GPU, bắt buộc gọi `t.detach().cpu().numpy().copy()` để tách khỏi graph, đưa về CPU, chuyển NumPy và tạo bản sao độc lập.",
+        "eliminationMarkdown": "**A** nhầm không dùng chung RAM; **B** thiếu `.detach().cpu()`; **D** hợp lệ hoàn toàn.",
+        "rawMarkdown": "  - Trên CPU, `torch.from_numpy(na)` dùng chung bộ nhớ với `na`, nên `tt[1] = 99.0` sửa trực tiếp `na` thành `[1.0, 99.0, 3.0]`. Khi tensor đang trên GPU, bắt buộc gọi `t.detach().cpu().numpy().copy()` để tách khỏi graph, đưa về CPU, chuyển NumPy và tạo bản sao độc lập.\n  - *Loại trừ:* **A** nhầm không dùng chung RAM; **B** thiếu `.detach().cpu()`; **D** hợp lệ hoàn toàn."
+      },
+      "contentHash": "32c3ce8a6c1e"
+    },
+    {
+      "id": "python-ds-122-q136",
+      "number": 136,
+      "chapterId": "ch-11",
+      "difficulty": "Vận dụng",
+      "type": "Code tracing",
+      "hasCode": true,
+      "codeLanguages": [
+        "python"
+      ],
+      "hasMath": true,
+      "hasTable": false,
+      "stemMarkdown": "Truy vết cơ chế cộng dồn gradient của PyTorch autograd trong đoạn mã sau:\n\n```python\nimport torch\n\nw = torch.tensor(2.0, requires_grad=True)\ny1 = w ** 2\ny1.backward()\ng1 = w.grad.item()\n\ny2 = 3 * w\ny2.backward()\ng2 = w.grad.item()\n\nw.grad.zero_()\ny3 = 3 * w\ny3.backward()\ng3 = w.grad.item()\n\nprint(g1, g2, g3)\n```\n\nGiá trị `g1, g2, g3` in ra lần lượt là:",
+      "options": [
+        {
+          "key": "A",
+          "markdown": "`4.0 3.0 3.0`"
+        },
+        {
+          "key": "B",
+          "markdown": "`4.0 7.0 3.0`"
+        },
+        {
+          "key": "C",
+          "markdown": "`2.0 5.0 3.0`"
+        },
+        {
+          "key": "D",
+          "markdown": "`4.0 12.0 0.0`"
+        }
+      ],
+      "answer": "B",
+      "explanation": {
+        "note": null,
+        "summaryMarkdown": "- `y1 = w**2` → đạo hàm $2w = 4.0$ (`g1 = 4.0`). PyTorch **cộng dồn** gradient vào `.grad`: `y2 = 3*w` có đạo hàm `3.0` nên `g2 = 4.0 + 3.0 = 7.0`. Sau `w.grad.zero_()`, `y3.backward()` ghi lại `g3 = 3.0`.",
+        "eliminationMarkdown": "**A** quên gradient bị cộng dồn ở lần `backward()` thứ hai; **C** tính sai đạo hàm $w^2$; **D** sai phép cộng dồn và `zero_grad()`.",
+        "rawMarkdown": "  - `y1 = w**2` → đạo hàm $2w = 4.0$ (`g1 = 4.0`). PyTorch **cộng dồn** gradient vào `.grad`: `y2 = 3*w` có đạo hàm `3.0` nên `g2 = 4.0 + 3.0 = 7.0`. Sau `w.grad.zero_()`, `y3.backward()` ghi lại `g3 = 3.0`.\n  - *Loại trừ:* **A** quên gradient bị cộng dồn ở lần `backward()` thứ hai; **C** tính sai đạo hàm $w^2$; **D** sai phép cộng dồn và `zero_grad()`."
+      },
+      "contentHash": "4fbd5edc8ab1"
+    },
+    {
+      "id": "python-ds-122-q137",
+      "number": 137,
+      "chapterId": "ch-11",
+      "difficulty": "Thông hiểu",
+      "type": "Conceptual",
+      "hasCode": false,
+      "codeLanguages": [],
+      "hasMath": false,
+      "hasTable": false,
+      "stemMarkdown": "Khi đánh giá mô hình PyTorch và debug lỗi liên quan đến `device`/bộ nhớ, nhận định nào sau đây là **đúng**?",
+      "options": [
+        {
+          "key": "A",
+          "markdown": "Bọc bước đánh giá trong `torch.no_grad()` hoặc `torch.inference_mode()` giúp tắt tính gradient để tiết kiệm RAM và tăng tốc; dữ liệu và mô hình phải nằm cùng `device` (`cpu` hoặc `cuda`), tránh dùng `tensor.data` và cẩn thận với phép in-place như `add_`."
+        },
+        {
+          "key": "B",
+          "markdown": "Mô hình ở `cuda` có thể nhận trực tiếp tensor input ở `cpu` mà không cần gọi `.to(dev)`."
+        },
+        {
+          "key": "C",
+          "markdown": "`tensor.detach()` luôn sao chép sang một vùng nhớ hoàn toàn mới độc lập giống `clone()`."
+        },
+        {
+          "key": "D",
+          "markdown": "`torch.no_grad()` tự động chuyển mô hình sang chế độ `eval()` nên không cần gọi `model.eval()`."
+        }
+      ],
+      "answer": "A",
+      "explanation": {
+        "note": null,
+        "summaryMarkdown": "- `torch.no_grad()` / `inference_mode()` tắt autograd khi suy luận/đánh giá. Dữ liệu và model phải cùng `device`; tránh `.data` và cẩn thận phép in-place như `add_`.",
+        "eliminationMarkdown": "**B** khác device gây `RuntimeError`; **C** `detach()` vẫn dùng chung storage; **D** `no_grad()` không đổi trạng thái Dropout/BatchNorm nên vẫn cần `model.eval()`.",
+        "rawMarkdown": "  - `torch.no_grad()` / `inference_mode()` tắt autograd khi suy luận/đánh giá. Dữ liệu và model phải cùng `device`; tránh `.data` và cẩn thận phép in-place như `add_`.\n  - *Loại trừ:* **B** khác device gây `RuntimeError`; **C** `detach()` vẫn dùng chung storage; **D** `no_grad()` không đổi trạng thái Dropout/BatchNorm nên vẫn cần `model.eval()`."
+      },
+      "contentHash": "6534c8dacf61"
+    },
+    {
+      "id": "python-ds-122-q138",
+      "number": 138,
+      "chapterId": "ch-11",
+      "difficulty": "Vận dụng",
+      "type": "Predict the output",
+      "hasCode": true,
+      "codeLanguages": [
+        "python"
+      ],
+      "hasMath": true,
+      "hasTable": false,
+      "stemMarkdown": "Kết quả in ra của đoạn mã thao tác chiều và `einsum` trong PyTorch dưới đây là gì?\n\n```python\nimport torch\n\nu = torch.tensor([1, 2, 3])\nv = torch.tensor([4, 5, 6])\nA = torch.tensor([[1, 2], [3, 4]])\nB = torch.tensor([[2, 0], [1, 2]])\n\nprint(tuple(torch.cat([u, v], dim=0).shape))\nprint(tuple(torch.stack([u, v], dim=0).shape))\nprint(tuple(u.unsqueeze(1).shape))\nprint(torch.einsum('ij,jk->ik', A, B).tolist())\n```",
+      "options": [
+        {
+          "key": "A",
+          "markdown": "`(2, 3)`, `(6,)`, `(1, 3)`, `[[2, 0], [3, 8]]`"
+        },
+        {
+          "key": "B",
+          "markdown": "`(6,)`, `(6,)`, `(3, 1)`, `[[4, 4], [10, 8]]`"
+        },
+        {
+          "key": "C",
+          "markdown": "`(6,)`, `(2, 3)`, `(1, 3)`, `[[2, 4], [6, 8]]`"
+        },
+        {
+          "key": "D",
+          "markdown": "`(6,)`, `(2, 3)`, `(3, 1)`, `[[4, 4], [10, 8]]`"
+        }
+      ],
+      "answer": "D",
+      "explanation": {
+        "note": null,
+        "summaryMarkdown": "- `cat([u, v], dim=0)` nối trên trục có sẵn → `(6,)`; `stack([u, v], dim=0)` tạo trục mới → `(2, 3)`; `u.unsqueeze(1)` thêm trục tại dim 1 → `(3, 1)`.\n- `einsum('ij,jk->ik', A, B)` là nhân ma trận $AB$: $[[1\\cdot 2+2\\cdot 1, 1\\cdot 0+2\\cdot 2], [3\\cdot 2+4\\cdot 1, 3\\cdot 0+4\\cdot 2]] = [[4, 4], [10, 8]]$.",
+        "eliminationMarkdown": "**A** đảo `cat`/`stack`, sai trục `unsqueeze` và nhân ma trận; **B** nhầm `stack` giữ 1 chiều; **C** nhầm `einsum` thành nhân từng phần tử / sai trục `unsqueeze`.",
+        "rawMarkdown": "  - `cat([u, v], dim=0)` nối trên trục có sẵn → `(6,)`; `stack([u, v], dim=0)` tạo trục mới → `(2, 3)`; `u.unsqueeze(1)` thêm trục tại dim 1 → `(3, 1)`.\n  - `einsum('ij,jk->ik', A, B)` là nhân ma trận $AB$: $[[1\\cdot 2+2\\cdot 1, 1\\cdot 0+2\\cdot 2], [3\\cdot 2+4\\cdot 1, 3\\cdot 0+4\\cdot 2]] = [[4, 4], [10, 8]]$.\n  - *Loại trừ:* **A** đảo `cat`/`stack`, sai trục `unsqueeze` và nhân ma trận; **B** nhầm `stack` giữ 1 chiều; **C** nhầm `einsum` thành nhân từng phần tử / sai trục `unsqueeze`."
+      },
+      "contentHash": "850e49d2c76f"
+    },
+    {
+      "id": "python-ds-122-q139",
+      "number": 139,
+      "chapterId": "ch-11",
+      "difficulty": "Thông hiểu",
+      "type": "Conceptual",
+      "hasCode": false,
+      "codeLanguages": [],
+      "hasMath": false,
+      "hasTable": false,
+      "stemMarkdown": "Một bảng dữ liệu có cột `ma_vung` chứa các mã số `101`, `102`, `103` đại diện cho 3 khu vực địa lý (không có quan hệ lớn–nhỏ) cùng các cột số liên tục. Cách xử lý chuẩn trong Scikit-Learn để tránh hiểu nhầm thứ tự và chống rò rỉ dữ liệu khi dùng mô hình tuyến tính là:",
+      "options": [
+        {
+          "key": "A",
+          "markdown": "Giữ nguyên `101, 102, 103` và chỉ cần `StandardScaler` lên toàn bộ bảng trước khi chia tập train/test."
+        },
+        {
+          "key": "B",
+          "markdown": "Dùng `LabelEncoder` biến `ma_vung` thành `0, 1, 2` vì mô hình tuyến tính tự hiểu đó là nhãn danh mục."
+        },
+        {
+          "key": "C",
+          "markdown": "Chia train/test trước, sau đó bọc `ColumnTransformer` trong `Pipeline`: áp `OneHotEncoder` cho `ma_vung` và `StandardScaler` (kèm imputer nếu thiếu) cho cột số, chỉ `fit` trên tập train rồi `transform` trên val/test."
+        },
+        {
+          "key": "D",
+          "markdown": "Luôn điền mọi giá trị thiếu của cột số bằng `0` trước khi chia train/test."
+        }
+      ],
+      "answer": "C",
+      "explanation": {
+        "note": null,
+        "summaryMarkdown": "- Mã vùng là danh mục dạng số, không có thứ tự độ lớn; mô hình tuyến tính cần `OneHotEncoder`. Để chống rò rỉ dữ liệu, phải chia train/test trước và gói `ColumnTransformer` vào `Pipeline`, chỉ `fit` trên train.",
+        "eliminationMarkdown": "**A** rò rỉ dữ liệu và coi mã vùng như biến liên tục; **B** `LabelEncoder` vẫn gán thứ tự giả `0 < 1 < 2`; **D** không nên mặc định điền thiếu bằng `0`.",
+        "rawMarkdown": "  - Mã vùng là danh mục dạng số, không có thứ tự độ lớn; mô hình tuyến tính cần `OneHotEncoder`. Để chống rò rỉ dữ liệu, phải chia train/test trước và gói `ColumnTransformer` vào `Pipeline`, chỉ `fit` trên train.\n  - *Loại trừ:* **A** rò rỉ dữ liệu và coi mã vùng như biến liên tục; **B** `LabelEncoder` vẫn gán thứ tự giả `0 < 1 < 2`; **D** không nên mặc định điền thiếu bằng `0`."
+      },
+      "contentHash": "8ed21f600018"
+    },
+    {
+      "id": "python-ds-122-q140",
+      "number": 140,
+      "chapterId": "ch-11",
+      "difficulty": "Vận dụng",
+      "type": "Predict the output",
+      "hasCode": true,
+      "codeLanguages": [
+        "python"
+      ],
+      "hasMath": false,
+      "hasTable": false,
+      "stemMarkdown": "Đoạn mã kiểm tra dữ liệu bằng Pandas dưới đây in ra kết quả nào?\n\n```python\nimport pandas as pd\n\ndf = pd.DataFrame({'k': [1, 2, 2, 3], 'v': [5, 10, 15, 25]})\nprint(df['v'].between(10, 20).sum(), df.duplicated(subset=['k']).sum())\n```\n\nĐồng thời, tham số nào trong `pd.merge(...)` giúp kiểm tra ràng buộc khóa (như `'one_to_one'`, `'many_to_one'`) để tránh nhân bản dòng ngoài ý muốn?",
+      "options": [
+        {
+          "key": "A",
+          "markdown": "`1 2` và tham số `check=`"
+        },
+        {
+          "key": "B",
+          "markdown": "`2 1` và tham số `validate=`"
+        },
+        {
+          "key": "C",
+          "markdown": "`2 2` và tham số `verify_integrity=`"
+        },
+        {
+          "key": "D",
+          "markdown": "`1 1` và tham số `on=`"
+        }
+      ],
+      "answer": "B",
+      "explanation": {
+        "note": null,
+        "summaryMarkdown": "- `between(10, 20)` mặc định bao gồm cả hai đầu mút → `[10, 15]` khớp (`sum() == 2`). `duplicated(subset=['k'])` đánh dấu dòng lặp thứ hai trở đi (`k=2` lặp 1 lần → `sum() == 1`). Tham số kiểm tra ràng buộc khóa của `pd.merge` là `validate=`.",
+        "eliminationMarkdown": "**A**, **C**, **D** sai số lượng hoặc sai tên tham số (`merge` dùng `validate=`).",
+        "rawMarkdown": "  - `between(10, 20)` mặc định bao gồm cả hai đầu mút → `[10, 15]` khớp (`sum() == 2`). `duplicated(subset=['k'])` đánh dấu dòng lặp thứ hai trở đi (`k=2` lặp 1 lần → `sum() == 1`). Tham số kiểm tra ràng buộc khóa của `pd.merge` là `validate=`.\n  - *Loại trừ:* **A**, **C**, **D** sai số lượng hoặc sai tên tham số (`merge` dùng `validate=`)."
+      },
+      "contentHash": "432e5d5ff33c"
+    },
+    {
+      "id": "python-ds-122-q141",
+      "number": 141,
+      "chapterId": "ch-11",
+      "difficulty": "Thông hiểu",
+      "type": "Conceptual",
+      "hasCode": false,
+      "codeLanguages": [],
+      "hasMath": false,
+      "hasTable": false,
+      "stemMarkdown": "Khi chuẩn bị dữ liệu dạng bảng để **chống rò rỉ (data leakage)**, thao tác nào **được phép** thực hiện trước khi chia train/val/test, và thao tác nào **chỉ được `fit` sau khi chia** trên tập train?",
+      "options": [
+        {
+          "key": "A",
+          "markdown": "Trước khi chia: làm sạch theo luật cố định (`str.strip()`, `map()`, `drop_duplicates()`, bỏ giá trị bất khả thi). Sau khi chia: `fit` imputer, encoder và scaler **chỉ trên train**."
+        },
+        {
+          "key": "B",
+          "markdown": "Trước khi chia: `fit` `SimpleImputer(strategy='median')` và `StandardScaler` trên toàn bộ bảng. Sau khi chia: chỉ chạy `drop_duplicates()`."
+        },
+        {
+          "key": "C",
+          "markdown": "Mọi phép làm sạch đều phải chờ sau khi huấn luyện xong mô hình."
+        },
+        {
+          "key": "D",
+          "markdown": "Chỉ cần tránh rò rỉ khi dùng Deep Learning; các mô hình sklearn như `LogisticRegression` không bị ảnh hưởng bởi leakage."
+        }
+      ],
+      "answer": "A",
+      "explanation": {
+        "note": null,
+        "summaryMarkdown": "- Chỉ làm sạch theo luật cố định không phụ thuộc phân phối dữ liệu (`strip`, `map`, `drop_duplicates`, lọc giá trị vô lý) mới làm trước khi chia. Mọi bước có học thống kê (imputer, encoder, scaler, TF-IDF) chỉ được `fit` trên tập train rồi `transform` val/test.",
+        "eliminationMarkdown": "**B** gây rò rỉ thống kê từ test vào train; **C**, **D** sai nguyên tắc chống leakage.",
+        "rawMarkdown": "  - Chỉ làm sạch theo luật cố định không phụ thuộc phân phối dữ liệu (`strip`, `map`, `drop_duplicates`, lọc giá trị vô lý) mới làm trước khi chia. Mọi bước có học thống kê (imputer, encoder, scaler, TF-IDF) chỉ được `fit` trên tập train rồi `transform` val/test.\n  - *Loại trừ:* **B** gây rò rỉ thống kê từ test vào train; **C**, **D** sai nguyên tắc chống leakage."
+      },
+      "contentHash": "c8f7e900db2c"
+    },
+    {
+      "id": "python-ds-122-q142",
+      "number": 142,
+      "chapterId": "ch-11",
+      "difficulty": "Vận dụng",
+      "type": "Code analysis",
+      "hasCode": true,
+      "codeLanguages": [
+        "python"
+      ],
+      "hasMath": true,
+      "hasTable": false,
+      "stemMarkdown": "Xét đoạn mã trích xuất đặc trưng văn bản bằng `TfidfVectorizer`:\n\n```python\nfrom sklearn.feature_extraction.text import TfidfVectorizer\nimport numpy as np\n\ntrain_docs = [\"ai python\", \"ai data\", \"ml code\"]\ntest_docs = [\"ai transformer\"]\n\nvec = TfidfVectorizer(lowercase=True, norm='l2')\nX_tr = vec.fit_transform(train_docs)\nX_te = vec.transform(test_docs)\n```\n\nNhận định nào sau đây là **chính xác** (biết $\\text{idf}(t) = \\ln\\frac{1+n}{1+\\text{df}(t)} + 1$)?",
+      "options": [
+        {
+          "key": "A",
+          "markdown": "Từ `'transformer'` chưa xuất hiện ở train nên `X_te` sẽ tự mở rộng thêm 1 cột mới (shape `(1, 6)`)."
+        },
+        {
+          "key": "B",
+          "markdown": "`vec.transform(test_docs)` sẽ ném ngoại lệ `KeyError: 'transformer'`."
+        },
+        {
+          "key": "C",
+          "markdown": "`idf('ai')` nhỏ hơn `1.0` vì `'ai'` xuất hiện trong 2/3 văn bản."
+        },
+        {
+          "key": "D",
+          "markdown": "Từ lạ `'transformer'` bị bỏ qua khi `transform`, `X_te` giữ nguyên shape `(1, 5)` với đúng 1 phần tử khác 0 bằng `1.0` (do `norm='l2'`), và $\\text{idf}(\\text{'ai'}) = \\ln(4/3) + 1 \\approx 1.2877$."
+        }
+      ],
+      "answer": "D",
+      "explanation": {
+        "note": null,
+        "summaryMarkdown": "- `TfidfVectorizer` cố định từ vựng sau `fit_transform` (5 từ ở train) và bỏ qua từ lạ `'transformer'` khi `transform`. Dòng `X_te` chỉ còn `'ai'`, sau khi chuẩn hóa `norm='l2'` (độ dài vector = 1) thành `1.0`. Với $n=3, \\text{df}(\\text{'ai'})=2$: $\\text{idf}(\\text{'ai'}) = \\ln\\frac{1+3}{1+2} + 1 \\approx 1.2877$.",
+        "eliminationMarkdown": "**A**, **B** từ lạ không mở rộng vocab và không ném `KeyError`; **C** `idf` luôn $\\ge 1$.",
+        "rawMarkdown": "  - `TfidfVectorizer` cố định từ vựng sau `fit_transform` (5 từ ở train) và bỏ qua từ lạ `'transformer'` khi `transform`. Dòng `X_te` chỉ còn `'ai'`, sau khi chuẩn hóa `norm='l2'` (độ dài vector = 1) thành `1.0`. Với $n=3, \\text{df}(\\text{'ai'})=2$: $\\text{idf}(\\text{'ai'}) = \\ln\\frac{1+3}{1+2} + 1 \\approx 1.2877$.\n  - *Loại trừ:* **A**, **B** từ lạ không mở rộng vocab và không ném `KeyError`; **C** `idf` luôn $\\ge 1$."
+      },
+      "contentHash": "0a56bd3e6d53"
+    },
+    {
+      "id": "python-ds-122-q143",
+      "number": 143,
+      "chapterId": "ch-11",
+      "difficulty": "Nhận biết",
+      "type": "Conceptual",
+      "hasCode": false,
+      "codeLanguages": [],
+      "hasMath": false,
+      "hasTable": false,
+      "stemMarkdown": "Về các phương pháp **tokenization** và đặc thù xử lý **tiếng Việt**, phát biểu nào sau đây là **đúng**?",
+      "options": [
+        {
+          "key": "A",
+          "markdown": "Trong tiếng Việt, khoảng trắng luôn trùng khớp hoàn toàn với ranh giới từ nên không cần tách từ trước khi tokenize."
+        },
+        {
+          "key": "B",
+          "markdown": "**BPE** ghép các cặp ký hiệu xuất hiện lặp nhiều nhất; **WordPiece** khớp mảnh dài nhất (mảnh tiếp nối có tiền tố `##`); **Unigram** khởi tạo từ vựng lớn rồi tỉa dần. Với tiếng Việt cần bước tách từ riêng và luôn dùng tokenizer đi kèm mô hình."
+        },
+        {
+          "key": "C",
+          "markdown": "Tokenization theo byte làm tăng kích thước vocab lên hơn 100.000 mục cơ sở."
+        },
+        {
+          "key": "D",
+          "markdown": "Khi dùng PhoBERT, có thể tùy ý thay tokenizer của nó bằng `str.split()` để tăng tốc độ mà không ảnh hưởng chất lượng."
+        }
+      ],
+      "answer": "B",
+      "explanation": {
+        "note": null,
+        "summaryMarkdown": "- Định nghĩa đúng 3 thuật toán subword phổ biến (BPE, WordPiece có `##`, Unigram) và nguyên tắc xử lý tiếng Việt: cần tách từ trước và dùng đúng tokenizer đi kèm mô hình.",
+        "eliminationMarkdown": "**A** một từ tiếng Việt có thể gồm nhiều tiếng cách nhau bằng khoảng trắng; **C** byte-level chỉ có 256 byte cơ sở; **D** đổi tokenizer làm lệch hoàn toàn mapping ID của mô hình.",
+        "rawMarkdown": "  - Định nghĩa đúng 3 thuật toán subword phổ biến (BPE, WordPiece có `##`, Unigram) và nguyên tắc xử lý tiếng Việt: cần tách từ trước và dùng đúng tokenizer đi kèm mô hình.\n  - *Loại trừ:* **A** một từ tiếng Việt có thể gồm nhiều tiếng cách nhau bằng khoảng trắng; **C** byte-level chỉ có 256 byte cơ sở; **D** đổi tokenizer làm lệch hoàn toàn mapping ID của mô hình."
+      },
+      "contentHash": "f0eeb424e7ec"
+    },
+    {
+      "id": "python-ds-122-q144",
+      "number": 144,
+      "chapterId": "ch-11",
+      "difficulty": "Thông hiểu",
+      "type": "Conceptual",
+      "hasCode": false,
+      "codeLanguages": [],
+      "hasMath": false,
+      "hasTable": false,
+      "stemMarkdown": "Khẳng định nào sau đây mô tả **chính xác** về Token ID, Embedding và cách ghép batch chuỗi độ dài khác nhau?",
+      "options": [
+        {
+          "key": "A",
+          "markdown": "Hai token có ID gần nhau (vd: `10` và `11`) chắc chắn có ngữ nghĩa gần nhau trong không gian ngôn ngữ."
+        },
+        {
+          "key": "B",
+          "markdown": "`nn.Embedding(V, D)` mới khởi tạo đã chứa sẵn tri thức ngữ nghĩa giống Word2Vec và PhoBERT."
+        },
+        {
+          "key": "C",
+          "markdown": "Embedding tĩnh (Word2Vec, GloVe, FastText) gán mỗi từ một vector cố định, còn embedding ngữ cảnh (BERT, PhoBERT) cho `last_hidden_state` shape `(B, T, D)` phụ thuộc ngữ cảnh; khi ghép batch chuỗi cần `padding`, `truncation` và `attention_mask` (`1` = token thật, `0` = đệm)."
+        },
+        {
+          "key": "D",
+          "markdown": "Khi tính trung bình biểu diễn câu hoặc attention, cần nhân trọng số của token đệm (`attention_mask = 0`) lớn hơn token thật để giữ cân bằng độ dài."
+        }
+      ],
+      "answer": "C",
+      "explanation": {
+        "note": null,
+        "summaryMarkdown": "- Phân biệt đúng embedding tĩnh (1 từ 1 vector) vs ngữ cảnh (`last_hidden_state (B, T, D)` phụ thuộc câu), cùng bộ ba `padding`, `truncation`, `attention_mask` khi ghép batch.",
+        "eliminationMarkdown": "**A** ID chỉ là địa chỉ trong vocab; **B** `nn.Embedding` khởi tạo ngẫu nhiên chưa có ngữ nghĩa; **D** phải bỏ qua vị trí `attention_mask = 0` khi pooling/attention.",
+        "rawMarkdown": "  - Phân biệt đúng embedding tĩnh (1 từ 1 vector) vs ngữ cảnh (`last_hidden_state (B, T, D)` phụ thuộc câu), cùng bộ ba `padding`, `truncation`, `attention_mask` khi ghép batch.\n  - *Loại trừ:* **A** ID chỉ là địa chỉ trong vocab; **B** `nn.Embedding` khởi tạo ngẫu nhiên chưa có ngữ nghĩa; **D** phải bỏ qua vị trí `attention_mask = 0` khi pooling/attention."
+      },
+      "contentHash": "db484935f121"
+    },
+    {
+      "id": "python-ds-122-q145",
+      "number": 145,
+      "chapterId": "ch-11",
+      "difficulty": "Vận dụng",
+      "type": "Code analysis",
+      "hasCode": true,
+      "codeLanguages": [
+        "python"
+      ],
+      "hasMath": false,
+      "hasTable": false,
+      "stemMarkdown": "Trong pipeline xử lý âm thanh bằng `librosa`:\n\n```python\nimport numpy as np\n\n# Giả sử sau bước librosa.load(path, sr=16000, mono=True) có 48000 mẫu\n# và mfcc có shape (13, 120)\nmfcc = np.zeros((13, 120))\nfeat = np.vstack([mfcc, mfcc])  # đại diện [mfcc, delta(mfcc)]\nT = 300\nfeat = np.pad(feat, ((0, 0), (0, max(0, T - feat.shape[1]))))[:, :T]\nprint(feat.shape)\n```\n\nThời lượng đoạn âm thanh, tác dụng của `resample` thật và `feat.shape` in ra lần lượt là:",
+      "options": [
+        {
+          "key": "A",
+          "markdown": "Thời lượng `3.0` giây; `resample` thật đổi số mẫu nhưng **giữ nguyên thời lượng**; `feat.shape` là `(26, 300)`."
+        },
+        {
+          "key": "B",
+          "markdown": "Thời lượng `0.33` giây; `resample` làm thay đổi tốc độ phát và thời lượng; `feat.shape` là `(13, 300)`."
+        },
+        {
+          "key": "C",
+          "markdown": "Thời lượng `3.0` giây; `resample` chỉ đổi nhãn `sr` mà không đổi số mẫu; `feat.shape` là `(26, 120)`."
+        },
+        {
+          "key": "D",
+          "markdown": "Thời lượng `48.0` giây; `resample` luôn cắt bỏ khoảng lặng; `feat.shape` là `(300, 26)`."
+        }
+      ],
+      "answer": "A",
+      "explanation": {
+        "note": null,
+        "summaryMarkdown": "- Thời lượng = `48000 / 16000 = 3.0` giây. `resample` thật đổi số mẫu để giữ nguyên thời lượng. `np.vstack([mfcc, delta(mfcc)])` tạo `(26, 120)` rồi `np.pad` đệm chiều thời gian lên `300` → `(26, 300)`.",
+        "eliminationMarkdown": "**B**, **C**, **D** sai công thức thời lượng, bản chất `resample` hoặc thứ tự trục `(26, 300)`.",
+        "rawMarkdown": "  - Thời lượng = `48000 / 16000 = 3.0` giây. `resample` thật đổi số mẫu để giữ nguyên thời lượng. `np.vstack([mfcc, delta(mfcc)])` tạo `(26, 120)` rồi `np.pad` đệm chiều thời gian lên `300` → `(26, 300)`.\n  - *Loại trừ:* **B**, **C**, **D** sai công thức thời lượng, bản chất `resample` hoặc thứ tự trục `(26, 300)`."
+      },
+      "contentHash": "91f6eb97147a"
+    },
+    {
+      "id": "python-ds-122-q146",
+      "number": 146,
+      "chapterId": "ch-11",
+      "difficulty": "Nhận biết",
+      "type": "Conceptual",
+      "hasCode": false,
+      "codeLanguages": [],
+      "hasMath": false,
+      "hasTable": false,
+      "stemMarkdown": "Theo bảng chọn biểu đồ Matplotlib / Seaborn trong PF4DS v2, cặp ánh xạ **mục đích — biểu đồ** nào sau đây là **chính xác**?",
+      "options": [
+        {
+          "key": "A",
+          "markdown": "Phân phối: `pie`; Quan hệ giữa 2 biến: `countplot`; Danh mục: `kdeplot`."
+        },
+        {
+          "key": "B",
+          "markdown": "Xu hướng theo thời gian: `violinplot`; Phân phối: `heatmap`; Danh mục: `fill_between`."
+        },
+        {
+          "key": "C",
+          "markdown": "Ma trận tương quan: `countplot`; Phân phối mật độ: `barh`; Quan hệ nhiều cặp biến: `pie`."
+        },
+        {
+          "key": "D",
+          "markdown": "Phân phối: `hist`, `kdeplot`, `boxplot`, `violinplot`; Danh mục: `bar`/`barh`, `countplot`, `pie` (ít lớp); Xu hướng: `plot`, `fill_between`; Quan hệ: `scatter`/bubble, `heatmap` (tương quan), `pairplot`."
+        }
+      ],
+      "answer": "D",
+      "explanation": {
+        "note": null,
+        "summaryMarkdown": "- Đúng hoàn toàn theo bảng chọn biểu đồ Matplotlib/Seaborn trong PF4DS v2.",
+        "eliminationMarkdown": "**A**, **B**, **C** ghép sai loại biểu đồ với mục đích trực quan hóa.",
+        "rawMarkdown": "  - Đúng hoàn toàn theo bảng chọn biểu đồ Matplotlib/Seaborn trong PF4DS v2.\n  - *Loại trừ:* **A**, **B**, **C** ghép sai loại biểu đồ với mục đích trực quan hóa."
+      },
+      "contentHash": "fc702e3b4e5f"
+    },
+    {
+      "id": "python-ds-122-q147",
+      "number": 147,
+      "chapterId": "ch-11",
+      "difficulty": "Thông hiểu",
+      "type": "Conceptual",
+      "hasCode": false,
+      "codeLanguages": [],
+      "hasMath": true,
+      "hasTable": false,
+      "stemMarkdown": "Trong quy trình đánh giá mô hình học máy (Ch. 7 PF4DS v2), tập hợp nhận định nào sau đây là **chính xác**?",
+      "options": [
+        {
+          "key": "A",
+          "markdown": "K-fold là một thuật toán học máy có giám sát, và độ lệch chuẩn điểm giữa các fold chính là khoảng tin cậy 95%."
+        },
+        {
+          "key": "B",
+          "markdown": "`Residual` và `MAE` là hai tên gọi giống nhau của cùng một chỉ số tổng hợp trên toàn bộ tập dữ liệu."
+        },
+        {
+          "key": "C",
+          "markdown": "Khi lớp mất cân bằng nên dùng `StratifiedKFold` (thay vì `KFold` thường); luôn đối chiếu với baseline như `DummyClassifier(strategy='most_frequent')`; `residual` là sai số của **một điểm** ($y_i - \\hat{y}_i$), khác với `MAE` là trung bình trị tuyệt đối sai số."
+        },
+        {
+          "key": "D",
+          "markdown": "Tập `test` nên được dùng lặp đi lặp lại trong quá trình chọn hyperparameter để tìm ra bộ tham số tốt nhất."
+        }
+      ],
+      "answer": "C",
+      "explanation": {
+        "note": null,
+        "summaryMarkdown": "- `StratifiedKFold` giữ tỷ lệ lớp trong mỗi fold; baseline (`DummyClassifier`) là mốc tối thiểu phải vượt qua; `residual` là sai số từng điểm $y_i - \\hat{y}_i$, còn `MAE` là trung bình trị tuyệt đối sai số.",
+        "eliminationMarkdown": "**A** K-fold là cách đánh giá (không phải thuật toán) và std giữa fold không phải CI; **B** nhầm `residual` với `MAE`; **D** `test` chỉ được chấm đúng 1 lần cuối.",
+        "rawMarkdown": "  - `StratifiedKFold` giữ tỷ lệ lớp trong mỗi fold; baseline (`DummyClassifier`) là mốc tối thiểu phải vượt qua; `residual` là sai số từng điểm $y_i - \\hat{y}_i$, còn `MAE` là trung bình trị tuyệt đối sai số.\n  - *Loại trừ:* **A** K-fold là cách đánh giá (không phải thuật toán) và std giữa fold không phải CI; **B** nhầm `residual` với `MAE`; **D** `test` chỉ được chấm đúng 1 lần cuối."
+      },
+      "contentHash": "b043444597fb"
+    },
+    {
+      "id": "python-ds-122-q148",
+      "number": 148,
+      "chapterId": "ch-11",
+      "difficulty": "Thông hiểu",
+      "type": "Compare implementations",
+      "hasCode": false,
+      "codeLanguages": [],
+      "hasMath": true,
+      "hasTable": false,
+      "stemMarkdown": "So sánh hai kỹ thuật regularization cho hồi quy tuyến tính **Ridge (L2)** và **Lasso (L1)**:",
+      "options": [
+        {
+          "key": "A",
+          "markdown": "**Ridge** cộng $\\lambda\\|w\\|_2^2$ để co các hệ số về **gần 0**, còn **Lasso** cộng $\\lambda\\|w\\|_1$ có thể đưa một số hệ số về **đúng 0** (giúp chọn đặc trưng); hệ số $\\lambda$ được chọn bằng cross-validation."
+        },
+        {
+          "key": "B",
+          "markdown": "**Ridge** đưa nhiều hệ số về đúng 0 còn **Lasso** chỉ co hệ số về gần 0."
+        },
+        {
+          "key": "C",
+          "markdown": "Cả hai đều không có tác dụng khi mô hình bị overfit và chỉ dùng để xử lý underfit."
+        },
+        {
+          "key": "D",
+          "markdown": "Khi dữ liệu rất lớn không thể tính nghiệm đóng $(X^\\top X)^{-1} X^\\top y$, bắt buộc phải bỏ regularization vì mini-batch GD không hỗ trợ L1/L2."
+        }
+      ],
+      "answer": "A",
+      "explanation": {
+        "note": null,
+        "summaryMarkdown": "- L2 (**Ridge**) phạt bình phương trọng số nên co hệ số về gần 0 mượt mà; L1 (**Lasso**) phạt trị tuyệt đối tạo góc nhọn ở trục tọa độ nên đưa nhiều hệ số về đúng 0.",
+        "eliminationMarkdown": "**B** đảo Ridge/Lasso; **C** regularization dùng để chống **overfit**; **D** mini-batch GD vẫn kết hợp tốt với L1/L2.",
+        "rawMarkdown": "  - L2 (**Ridge**) phạt bình phương trọng số nên co hệ số về gần 0 mượt mà; L1 (**Lasso**) phạt trị tuyệt đối tạo góc nhọn ở trục tọa độ nên đưa nhiều hệ số về đúng 0.\n  - *Loại trừ:* **B** đảo Ridge/Lasso; **C** regularization dùng để chống **overfit**; **D** mini-batch GD vẫn kết hợp tốt với L1/L2."
+      },
+      "contentHash": "fd2c61665f31"
+    },
+    {
+      "id": "python-ds-122-q149",
+      "number": 149,
+      "chapterId": "ch-11",
+      "difficulty": "Vận dụng",
+      "type": "Conceptual",
+      "hasCode": false,
+      "codeLanguages": [],
+      "hasMath": true,
+      "hasTable": false,
+      "stemMarkdown": "Trong `LogisticRegression` của Scikit-Learn (và mở rộng nhiều lớp bằng `softmax`), nhận định nào sau đây **tránh được cả hai bẫy thường gặp**?",
+      "options": [
+        {
+          "key": "A",
+          "markdown": "Hệ số `coef_` là mức tăng xác suất $\\Delta p$ cố định khi $x$ tăng 1 đơn vị; tham số `C` càng lớn thì regularization càng mạnh."
+        },
+        {
+          "key": "B",
+          "markdown": "Hệ số `coef_` là thay đổi **log-odds** ($e^\\beta$ là tỉ số odds khi $x$ tăng 1 đơn vị, không suy ra nhân quả); **`C` là nghịch đảo của regularization** (`C` lớn bám dữ liệu/hệ số lớn, `C` nhỏ phạt mạnh/co về 0); ngưỡng mặc định `0.5` của `predict` chưa chắc tối ưu theo bài toán; đa lớp dùng `softmax` đưa logits `(N×K)` thành xác suất có tổng mỗi hàng bằng 1."
+        },
+        {
+          "key": "C",
+          "markdown": "Loss cross-entropy của Logistic Regression luôn có nghiệm đóng giống Linear Regression nên không cần GD/Newton."
+        },
+        {
+          "key": "D",
+          "markdown": "Nếu `predict` dùng ngưỡng `0.5`, có thể thay thế hoàn toàn việc chọn ngưỡng theo mục tiêu kinh doanh (recall/precision)."
+        }
+      ],
+      "answer": "B",
+      "explanation": {
+        "note": null,
+        "summaryMarkdown": "- Tổng hợp đúng 4 ý trọng tâm: `coef_` là thay đổi log-odds ($e^\\beta$ là odds ratio); `C` nghịch đảo cường độ regularization; ngưỡng `0.5` cần chọn lại theo mục tiêu bài toán; `softmax` chuẩn hóa logits đa lớp thành phân phối xác suất từng hàng.",
+        "eliminationMarkdown": "**A** sai cả ý nghĩa `coef_` lẫn chiều của `C`; **C** cross-entropy không có nghiệm đóng; **D** ngưỡng `0.5` chỉ là mặc định của `predict()`.",
+        "rawMarkdown": "  - Tổng hợp đúng 4 ý trọng tâm: `coef_` là thay đổi log-odds ($e^\\beta$ là odds ratio); `C` nghịch đảo cường độ regularization; ngưỡng `0.5` cần chọn lại theo mục tiêu bài toán; `softmax` chuẩn hóa logits đa lớp thành phân phối xác suất từng hàng.\n  - *Loại trừ:* **A** sai cả ý nghĩa `coef_` lẫn chiều của `C`; **C** cross-entropy không có nghiệm đóng; **D** ngưỡng `0.5` chỉ là mặc định của `predict()`."
+      },
+      "contentHash": "7c1801dfeddd"
+    },
+    {
+      "id": "python-ds-122-q150",
+      "number": 150,
+      "chapterId": "ch-11",
+      "difficulty": "Vận dụng",
+      "type": "Compare implementations",
+      "hasCode": false,
+      "codeLanguages": [],
+      "hasMath": true,
+      "hasTable": false,
+      "stemMarkdown": "So sánh **LDA (Fisher)** và **PCA** trong giảm chiều dữ liệu:",
+      "options": [
+        {
+          "key": "A",
+          "markdown": "Cả LDA và PCA đều là học không giám sát (không dùng nhãn $y$) và đều không cần chuẩn hóa (scale)."
+        },
+        {
+          "key": "B",
+          "markdown": "PCA có thể tạo tối đa $C - 1$ thành phần (với $C$ là số lớp), còn LDA không bị giới hạn bởi số lớp."
+        },
+        {
+          "key": "C",
+          "markdown": "`explained_variance_ratio_` cho biết chính xác độ chính xác phân loại của PCA; dấu của các trục chính là cố định duy nhất và không bao giờ đảo."
+        },
+        {
+          "key": "D",
+          "markdown": "**LDA** có dùng nhãn $y$, tối đa hóa $\\frac{w^\\top S_B w}{w^\\top S_W w}$ và cho tối đa **$C - 1$** thành phần; **PCA** không dùng nhãn, lấy vector riêng của ma trận hiệp phương sai theo trị riêng giảm dần, cần scale trước, và `explained_variance_ratio_` cho biết phần phương sai giải thích được (dấu trục có thể đảo)."
+        }
+      ],
+      "answer": "D",
+      "explanation": {
+        "note": null,
+        "summaryMarkdown": "- **LDA** có giám sát (dùng $y$), tối đa hóa độ tách giữa lớp so với độ phân tán trong lớp, tối đa $C-1$ thành phần. **PCA** không giám sát, tìm trục phương sai cực đại từ ma trận hiệp phương sai, cần scale và xem `explained_variance_ratio_` (dấu trục có thể đảo).",
+        "eliminationMarkdown": "**A** LDA có dùng nhãn và PCA cần scale; **B** đảo giới hạn $C-1$; **C** `explained_variance_ratio_` đo phương sai chứ không phải accuracy và dấu trục có thể đảo.",
+        "rawMarkdown": "  - **LDA** có giám sát (dùng $y$), tối đa hóa độ tách giữa lớp so với độ phân tán trong lớp, tối đa $C-1$ thành phần. **PCA** không giám sát, tìm trục phương sai cực đại từ ma trận hiệp phương sai, cần scale và xem `explained_variance_ratio_` (dấu trục có thể đảo).\n  - *Loại trừ:* **A** LDA có dùng nhãn và PCA cần scale; **B** đảo giới hạn $C-1$; **C** `explained_variance_ratio_` đo phương sai chứ không phải accuracy và dấu trục có thể đảo."
+      },
+      "contentHash": "0b8a5ce113d4"
+    },
+    {
+      "id": "python-ds-122-q151",
+      "number": 151,
+      "chapterId": "ch-11",
+      "difficulty": "Vận dụng",
+      "type": "Conceptual",
+      "hasCode": false,
+      "codeLanguages": [],
+      "hasMath": false,
+      "hasTable": false,
+      "stemMarkdown": "Về **Naive Bayes** (`GaussianNB` và `MultinomialNB`), tập phát biểu nào sau đây là **chính xác**?",
+      "options": [
+        {
+          "key": "A",
+          "markdown": "`GaussianNB` bắt buộc phải `StandardScaler` trước khi train, còn `MultinomialNB` chấp nhận đặc trưng âm tùy ý."
+        },
+        {
+          "key": "B",
+          "markdown": "Likelihood lớn nhất luôn đảm bảo posterior lớn nhất, và việc nhân đôi một đặc trưng không làm thay đổi dự đoán của Naive Bayes."
+        },
+        {
+          "key": "C",
+          "markdown": "`GaussianNB` học `class_prior_`, `theta_`, `var_` (có `var_smoothing` đặt sàn phương sai, không cần scale); `MultinomialNB` dùng cho đặc trưng đếm không âm với làm trơn Laplace `alpha` tránh xác suất 0; cần tính cả **prior** khi so posterior và **tránh sao chép cột** vì bằng chứng sẽ bị tính hai lần."
+        },
+        {
+          "key": "D",
+          "markdown": "Naive Bayes không giả định các đặc trưng độc lập có điều kiện theo nhãn nên xử lý hoàn hảo các cột trùng lặp."
+        }
+      ],
+      "answer": "C",
+      "explanation": {
+        "note": null,
+        "summaryMarkdown": "- Tổng hợp chính xác các thuộc tính và bẫy của `GaussianNB` và `MultinomialNB`: `var_smoothing`, Laplace `alpha`, ảnh hưởng của `prior` lên posterior, và bẫy nhân đôi cột làm tính bằng chứng hai lần.",
+        "eliminationMarkdown": "**A** `GaussianNB` không cần scale và `MultinomialNB` yêu cầu đếm không âm; **B** prior có thể đảo kết quả và nhân đôi cột làm sai posterior; **D** chữ *Naive* chính là giả định độc lập có điều kiện.",
+        "rawMarkdown": "  - Tổng hợp chính xác các thuộc tính và bẫy của `GaussianNB` và `MultinomialNB`: `var_smoothing`, Laplace `alpha`, ảnh hưởng của `prior` lên posterior, và bẫy nhân đôi cột làm tính bằng chứng hai lần.\n  - *Loại trừ:* **A** `GaussianNB` không cần scale và `MultinomialNB` yêu cầu đếm không âm; **B** prior có thể đảo kết quả và nhân đôi cột làm sai posterior; **D** chữ *Naive* chính là giả định độc lập có điều kiện."
+      },
+      "contentHash": "65731436c101"
+    },
+    {
+      "id": "python-ds-122-q152",
+      "number": 152,
+      "chapterId": "ch-11",
+      "difficulty": "Thông hiểu",
+      "type": "Conceptual",
+      "hasCode": false,
+      "codeLanguages": [],
+      "hasMath": true,
+      "hasTable": false,
+      "stemMarkdown": "Xét `kNN` và `SVC` tuyến tính (SVM) sau khi đã chuẩn hóa dữ liệu (`StandardScaler`):",
+      "options": [
+        {
+          "key": "A",
+          "markdown": "`k=1` cho biên quyết định mượt nhất, ít overfit nhất; `SVC` mặc định có sẵn `predict_proba()`."
+        },
+        {
+          "key": "B",
+          "markdown": "`kNN` với `k=1` dễ overfit còn `k` lớn cho biên mượt hơn; `SVC` tìm siêu phẳng lề cực đại rộng $2/\\|w\\|$, `C` nhỏ cho lề rộng/nhiều support vector, `C` lớn cho lề hẹp; mặc định `SVC` **không có `predict_proba`** (cần `probability=True`) và `decision_function` là khoảng cách có dấu tới biên (không phải xác suất)."
+        },
+        {
+          "key": "C",
+          "markdown": "`kNN` và `SVC` hoàn toàn bất biến với thang đo nên không cần `StandardScaler`."
+        },
+        {
+          "key": "D",
+          "markdown": "Khi dùng `SVC`, `C` nhỏ luôn làm biên hẹp lại và số lượng support vector giảm về 0."
+        }
+      ],
+      "answer": "B",
+      "explanation": {
+        "note": null,
+        "summaryMarkdown": "- Đúng bản chất `kNN` và `SVC` tuyến tính (lề $2/\\|w\\|$, vai trò `C`, `decision_function` là khoảng cách có dấu tới biên, mặc định không có `predict_proba`).",
+        "eliminationMarkdown": "**A** `k=1` dễ overfit và SVC mặc định không có `predict_proba`; **C** cả hai cần `StandardScaler`; **D** `C` nhỏ cho lề rộng và **nhiều** support vector hơn.",
+        "rawMarkdown": "  - Đúng bản chất `kNN` và `SVC` tuyến tính (lề $2/\\|w\\|$, vai trò `C`, `decision_function` là khoảng cách có dấu tới biên, mặc định không có `predict_proba`).\n  - *Loại trừ:* **A** `k=1` dễ overfit và SVC mặc định không có `predict_proba`; **C** cả hai cần `StandardScaler`; **D** `C` nhỏ cho lề rộng và **nhiều** support vector hơn."
+      },
+      "contentHash": "e0a8dcaef581"
+    },
+    {
+      "id": "python-ds-122-q153",
+      "number": 153,
+      "chapterId": "ch-11",
+      "difficulty": "Vận dụng",
+      "type": "Conceptual",
+      "hasCode": false,
+      "codeLanguages": [],
+      "hasMath": true,
+      "hasTable": false,
+      "stemMarkdown": "Với bài toán phân loại đa lớp $K$ lớp, **Kernel trick** và hồi quy **SVR**, phát biểu nào sau đây là **đúng**?",
+      "options": [
+        {
+          "key": "A",
+          "markdown": "**OvO** (mặc định của `SVC`) tạo $K(K-1)/2$ bộ phân loại, **OvR** (`LinearSVC`) tạo $K$ bộ; Kernel trick tính $k(x, x') = \\phi(x)^\\top \\phi(x')$ không cần ánh xạ tường minh (RBF: $\\exp(-\\gamma\\|x - x'\\|^2)$); **SVR** xây một \"ống\" dày $\\varepsilon$ quanh đường dự đoán và **không phạt** các điểm nằm trong ống."
+        },
+        {
+          "key": "B",
+          "markdown": "**OvO** luôn tạo đúng $K$ bộ phân loại, còn **OvR** tạo $K(K-1)/2$ bộ."
+        },
+        {
+          "key": "C",
+          "markdown": "Kernel trick bắt buộc phải tính tường minh vector vô hạn chiều $\\phi(x)$ trước khi lấy tích vô hướng."
+        },
+        {
+          "key": "D",
+          "markdown": "Trong SVR, mọi điểm nằm bên trong ống $\\varepsilon$ bị phạt nặng nhất, còn điểm nằm ngoài ống được bỏ qua."
+        }
+      ],
+      "answer": "A",
+      "explanation": {
+        "note": null,
+        "summaryMarkdown": "- Đúng số lượng bộ phân loại đa lớp của OvO ($K(K-1)/2$) và OvR ($K$), ý tưởng Kernel trick và ống $\\varepsilon$ không phạt của SVR.",
+        "eliminationMarkdown": "**B** đảo OvO/OvR; **C** kernel trick giúp *không cần* tính tường minh $\\phi(x)$; **D** trong SVR, điểm nằm *trong* ống mới không bị phạt.",
+        "rawMarkdown": "  - Đúng số lượng bộ phân loại đa lớp của OvO ($K(K-1)/2$) và OvR ($K$), ý tưởng Kernel trick và ống $\\varepsilon$ không phạt của SVR.\n  - *Loại trừ:* **B** đảo OvO/OvR; **C** kernel trick giúp *không cần* tính tường minh $\\phi(x)$; **D** trong SVR, điểm nằm *trong* ống mới không bị phạt."
+      },
+      "contentHash": "25cee41348ef"
+    },
+    {
+      "id": "python-ds-122-q154",
+      "number": 154,
+      "chapterId": "ch-11",
+      "difficulty": "Thông hiểu",
+      "type": "Conceptual",
+      "hasCode": false,
+      "codeLanguages": [],
+      "hasMath": false,
+      "hasTable": false,
+      "stemMarkdown": "Về **Cây quyết định (Decision Tree)** trong Scikit-Learn, phát biểu nào sau đây là **chính xác**?",
+      "options": [
+        {
+          "key": "A",
+          "markdown": "Cây quyết định rất nhạy với thang đo nên bắt buộc phải dùng `StandardScaler` trước khi `fit`."
+        },
+        {
+          "key": "B",
+          "markdown": "Tăng `max_depth` vô hạn và giảm `min_samples_leaf` về `1` là cách chính để chống overfit."
+        },
+        {
+          "key": "C",
+          "markdown": "Hàm `export_text()` dùng để xóa các nút lá dư thừa (pruning), còn `feature_importances_` cho biết dấu tương quan âm/dương của từng đặc trưng."
+        },
+        {
+          "key": "D",
+          "markdown": "Cây được xây tham lam theo độ giảm impurity (Gini / Entropy / Information Gain), **không cần scale** vì thứ tự giá trị không đổi; chống overfit bằng `max_depth`, `min_samples_leaf`, `pruning`; hỗ trợ `export_text()` và `feature_importances_`."
+        }
+      ],
+      "answer": "D",
+      "explanation": {
+        "note": null,
+        "summaryMarkdown": "- Cây quyết định dựa trên thứ tự giá trị nên không cần scale; dùng `max_depth`, `min_samples_leaf`, `pruning` để chống overfit; có sẵn `export_text()` và `feature_importances_`.",
+        "eliminationMarkdown": "**A** không cần scale; **B** tăng sâu/giảm `min_samples_leaf` làm **tăng** overfit; **C** sai công dụng của `export_text()` và `feature_importances_`.",
+        "rawMarkdown": "  - Cây quyết định dựa trên thứ tự giá trị nên không cần scale; dùng `max_depth`, `min_samples_leaf`, `pruning` để chống overfit; có sẵn `export_text()` và `feature_importances_`.\n  - *Loại trừ:* **A** không cần scale; **B** tăng sâu/giảm `min_samples_leaf` làm **tăng** overfit; **C** sai công dụng của `export_text()` và `feature_importances_`."
+      },
+      "contentHash": "2a1bf8a17010"
+    },
+    {
+      "id": "python-ds-122-q155",
+      "number": 155,
+      "chapterId": "ch-11",
+      "difficulty": "Vận dụng",
+      "type": "Compare implementations",
+      "hasCode": false,
+      "codeLanguages": [],
+      "hasMath": false,
+      "hasTable": false,
+      "stemMarkdown": "Chọn bảng đối chiếu **đúng** giữa các phương pháp **Ensemble**:",
+      "options": [
+        {
+          "key": "A",
+          "markdown": "**Bagging** huấn luyện tuần tự để giảm bias; **Boosting** huấn luyện song song để giảm variance."
+        },
+        {
+          "key": "B",
+          "markdown": "**Bagging** (bootstrap, song song) và **Random Forest** (bagging cây + chọn ngẫu nhiên `max_features` ở mỗi nút) giúp **giảm variance**; **Boosting** (AdaBoost/Gradient Boosting, tuần tự, mô hình sau sửa lỗi mô hình trước) giúp **giảm bias**; **Voting** gộp mô hình khác loại (*hard*: đa số nhãn, *soft*: trung bình xác suất); **Stacking** huấn luyện meta-model từ dự đoán *out-of-fold* của các mô hình nền."
+        },
+        {
+          "key": "C",
+          "markdown": "**Voting soft** chỉ lấy đa số nhãn mà không dùng xác suất; **Stacking** huấn luyện meta-model trực tiếp trên nhãn gốc `y` mà không dùng dự đoán của mô hình nền."
+        },
+        {
+          "key": "D",
+          "markdown": "**Random Forest** luôn dùng tất cả đặc trưng ở mọi nút giống Bagging thuần túy nên mọi cây hoàn toàn giống hệt nhau."
+        }
+      ],
+      "answer": "B",
+      "explanation": {
+        "note": null,
+        "summaryMarkdown": "- Bảng phân biệt chuẩn cả 5 kỹ thuật Ensemble: Bagging & Random Forest (giảm variance), Boosting (giảm bias), Voting (hard/soft) và Stacking (meta-model học từ dự đoán out-of-fold).",
+        "eliminationMarkdown": "**A** đảo Bagging/Boosting; **C** Voting soft dùng trung bình xác suất và Stacking dùng dự đoán out-of-fold; **D** Random Forest chọn ngẫu nhiên `max_features` ở mỗi nút để đa dạng hóa cây.",
+        "rawMarkdown": "  - Bảng phân biệt chuẩn cả 5 kỹ thuật Ensemble: Bagging & Random Forest (giảm variance), Boosting (giảm bias), Voting (hard/soft) và Stacking (meta-model học từ dự đoán out-of-fold).\n  - *Loại trừ:* **A** đảo Bagging/Boosting; **C** Voting soft dùng trung bình xác suất và Stacking dùng dự đoán out-of-fold; **D** Random Forest chọn ngẫu nhiên `max_features` ở mỗi nút để đa dạng hóa cây."
+      },
+      "contentHash": "86753e781d37"
+    },
+    {
+      "id": "python-ds-122-q156",
+      "number": 156,
+      "chapterId": "ch-11",
+      "difficulty": "Vận dụng nâng cao",
+      "type": "Code tracing",
+      "hasCode": true,
+      "codeLanguages": [
+        "python"
+      ],
+      "hasMath": true,
+      "hasTable": false,
+      "stemMarkdown": "Cho nhãn nhị phân thực tế và xác suất dự đoán:\n\n```python\nimport numpy as np\nfrom sklearn.metrics import brier_score_loss\n\ny = np.array([0, 1, 1, 0])\np = np.array([0.2, 0.8, 0.6, 0.4])\nprint(round(brier_score_loss(y, p), 4))\n```\n\nGiá trị **Brier score** in ra và nhận định **đúng** về **ROC-AUC**, **PR-AUC** và **Bootstrap CI 95%** là:",
+      "options": [
+        {
+          "key": "A",
+          "markdown": "`0.4`; ROC-AUC luôn tốt hơn PR-AUC khi dữ liệu lệch lớp cực mạnh (1% lớp dương)."
+        },
+        {
+          "key": "B",
+          "markdown": "`0.1`; Brier score càng **cao** càng tốt (`1.0` là hoàn hảo); Bootstrap phải huấn luyện lại mô hình 1000 lần."
+        },
+        {
+          "key": "C",
+          "markdown": "`0.1`; Brier score càng **thấp** càng tốt (`0` là hoàn hảo); khi dữ liệu lệch lớp mạnh nên ưu tiên **PR-AUC (Average Precision)** vì mốc ngẫu nhiên là tỉ lệ lớp dương; **Bootstrap CI 95%** lấy mẫu có hoàn lại từ tập test $B$ lần (thường $1000$), tính metric mỗi lần rồi lấy phân vị 2.5% và 97.5% mà không cần train lại mô hình."
+        },
+        {
+          "key": "D",
+          "markdown": "`0.25`; ROC-AUC phụ thuộc trực tiếp vào một ngưỡng cắt duy nhất là `0.5`."
+        }
+      ],
+      "answer": "C",
+      "explanation": {
+        "note": null,
+        "summaryMarkdown": "- Brier score = $\\frac{1}{4}[(0.2-0)^2 + (0.8-1)^2 + (0.6-1)^2 + (0.4-0)^2] = \\frac{0.04+0.04+0.16+0.16}{4} = 0.1$ (càng thấp càng tốt). Kèm định nghĩa chuẩn của PR-AUC (lệch lớp mạnh) và Bootstrap CI 95% trên tập test (không train lại).",
+        "eliminationMarkdown": "**A** sai phép tính và khi lệch lớp mạnh PR-AUC hữu ích hơn ROC-AUC; **B** sai chiều Brier và Bootstrap không train lại; **D** sai phép tính và ROC-AUC không phụ thuộc ngưỡng đơn.",
+        "rawMarkdown": "  - Brier score = $\\frac{1}{4}[(0.2-0)^2 + (0.8-1)^2 + (0.6-1)^2 + (0.4-0)^2] = \\frac{0.04+0.04+0.16+0.16}{4} = 0.1$ (càng thấp càng tốt). Kèm định nghĩa chuẩn của PR-AUC (lệch lớp mạnh) và Bootstrap CI 95% trên tập test (không train lại).\n  - *Loại trừ:* **A** sai phép tính và khi lệch lớp mạnh PR-AUC hữu ích hơn ROC-AUC; **B** sai chiều Brier và Bootstrap không train lại; **D** sai phép tính và ROC-AUC không phụ thuộc ngưỡng đơn."
+      },
+      "contentHash": "1e246fc3eaa4"
+    },
+    {
+      "id": "python-ds-122-q157",
+      "number": 157,
+      "chapterId": "ch-11",
+      "difficulty": "Vận dụng",
+      "type": "Predict the output",
+      "hasCode": true,
+      "codeLanguages": [
+        "python"
+      ],
+      "hasMath": true,
+      "hasTable": false,
+      "stemMarkdown": "Kết quả in ra của đoạn mã tính các chỉ số đánh giá hồi quy dưới đây là gì?\n\n```python\nimport numpy as np\nfrom sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score\n\ny_true = np.array([1.0, 2.0, 3.0, 4.0])\ny_pred = np.array([1.0, 3.0, 2.0, 4.0])\n\nmae = mean_absolute_error(y_true, y_pred)\nmse = mean_squared_error(y_true, y_pred)\nrmse = np.sqrt(mse)\nr2 = r2_score(y_true, y_pred)\nprint(mae, mse, round(rmse, 4), round(r2, 4))\n```",
+      "options": [
+        {
+          "key": "A",
+          "markdown": "`0.5 0.5 0.7071 0.6`"
+        },
+        {
+          "key": "B",
+          "markdown": "`0.5 0.25 0.5 0.8`"
+        },
+        {
+          "key": "C",
+          "markdown": "`1.0 1.0 1.0 0.4`"
+        },
+        {
+          "key": "D",
+          "markdown": "`0.5 0.5 0.7071 0.0`"
+        }
+      ],
+      "answer": "A",
+      "explanation": {
+        "note": null,
+        "summaryMarkdown": "- Sai số $e = [0, -1, 1, 0]$ → $\\text{MAE} = 2/4 = 0.5$, $\\text{MSE} = 2/4 = 0.5$, $\\text{RMSE} = \\sqrt{0.5} \\approx 0.7071$. $\\bar{y} = 2.5$, $\\text{SST} = 2.25 + 0.25 + 0.25 + 2.25 = 5.0$, $\\text{SSE} = 2.0$ → $R^2 = 1 - 2.0/5.0 = 0.6$.",
+        "eliminationMarkdown": "**B** nhầm `MSE` thành `0.25`; **C** tính sai tổng sai số; **D** $R^2 = 0$ tương đương đoán trung bình $\\bar{y}$.",
+        "rawMarkdown": "  - Sai số $e = [0, -1, 1, 0]$ → $\\text{MAE} = 2/4 = 0.5$, $\\text{MSE} = 2/4 = 0.5$, $\\text{RMSE} = \\sqrt{0.5} \\approx 0.7071$. $\\bar{y} = 2.5$, $\\text{SST} = 2.25 + 0.25 + 0.25 + 2.25 = 5.0$, $\\text{SSE} = 2.0$ → $R^2 = 1 - 2.0/5.0 = 0.6$.\n  - *Loại trừ:* **B** nhầm `MSE` thành `0.25`; **C** tính sai tổng sai số; **D** $R^2 = 0$ tương đương đoán trung bình $\\bar{y}$."
+      },
+      "contentHash": "b7a72ddb4db8"
+    },
+    {
+      "id": "python-ds-122-q158",
+      "number": 158,
+      "chapterId": "ch-11",
+      "difficulty": "Vận dụng",
+      "type": "Find the bug",
+      "hasCode": true,
+      "codeLanguages": [
+        "python"
+      ],
+      "hasMath": false,
+      "hasTable": false,
+      "stemMarkdown": "Quan sát vòng lặp huấn luyện và đánh giá PyTorch dưới đây:\n\n```python\nloss_fn = nn.CrossEntropyLoss()\nmodel.train()\nfor X, y in train_loader:\n    probs = torch.softmax(model(X), dim=1)\n    loss = loss_fn(probs, y)\n    loss.backward()\n    opt.step()\n\nwith torch.no_grad():\n    for X, y in val_loader:\n        pred = model(X).argmax(dim=1)\n```\n\nĐoạn mã trên mắc đồng thời **những lỗi nghiêm trọng nào**?",
+      "options": [
+        {
+          "key": "A",
+          "markdown": "Không có lỗi nào; `CrossEntropyLoss` bắt buộc nhận xác suất sau `softmax`."
+        },
+        {
+          "key": "B",
+          "markdown": "Chỉ thiếu lệnh gọi `model.zero_grad()` ở sau `opt.step()`."
+        },
+        {
+          "key": "C",
+          "markdown": "Lỗi duy nhất là `argmax(dim=1)` phải đổi thành `argmax(dim=0)`."
+        },
+        {
+          "key": "D",
+          "markdown": "Ba lỗi: (1) truyền xác suất qua `softmax` vào `nn.CrossEntropyLoss()` trong khi nó nhận **logits thô** (tương tự `BCEWithLogitsLoss`); (2) thiếu `opt.zero_grad()` trước mỗi bước `backward()` khiến gradient cộng dồn; (3) thiếu `model.eval()` trước vòng đánh giá nên BatchNorm và Dropout vẫn ở chế độ train."
+        }
+      ],
+      "answer": "D",
+      "explanation": {
+        "note": null,
+        "summaryMarkdown": "- Thứ tự chuẩn trong PyTorch: `model.train()` → `opt.zero_grad()` → `loss = loss_fn(model(X), y)` (với logits thô) → `loss.backward()` → `opt.step()`, và trước vòng validation phải gọi `model.eval()` kèm `with torch.no_grad():`.",
+        "eliminationMarkdown": "**A**, **B**, **C** đều bỏ sót ít nhất 2 trong 3 lỗi nghiêm trọng trên.",
+        "rawMarkdown": "  - Thứ tự chuẩn trong PyTorch: `model.train()` → `opt.zero_grad()` → `loss = loss_fn(model(X), y)` (với logits thô) → `loss.backward()` → `opt.step()`, và trước vòng validation phải gọi `model.eval()` kèm `with torch.no_grad():`.\n  - *Loại trừ:* **A**, **B**, **C** đều bỏ sót ít nhất 2 trong 3 lỗi nghiêm trọng trên."
+      },
+      "contentHash": "e55b316d8eaa"
+    },
+    {
+      "id": "python-ds-122-q159",
+      "number": 159,
+      "chapterId": "ch-11",
+      "difficulty": "Thông hiểu",
+      "type": "Conceptual",
+      "hasCode": false,
+      "codeLanguages": [],
+      "hasMath": true,
+      "hasTable": false,
+      "stemMarkdown": "Về nền tảng huấn luyện **Deep Learning** (Ch. 13 PF4DS v2), tập phát biểu nào sau đây là **chính xác**?",
+      "options": [
+        {
+          "key": "A",
+          "markdown": "Dùng toàn bộ `sigmoid` rất sâu giúp tránh hoàn toàn hiện tượng *vanishing gradient* mà không cần `ReLU` hay `BatchNorm`."
+        },
+        {
+          "key": "B",
+          "markdown": "Gradient đi ngược dùng **chain rule** (backpropagation) để cập nhật trọng số $w \\leftarrow w - \\eta\\nabla L$ (optimizer như SGD, Adam); **vanishing gradient** do `sigmoid`/`tanh` bão hòa được khắc phục bằng **ReLU**, **residual connection** ($F(x) + x$), **BatchNorm** và khởi tạo tốt; chống overfit bằng **dropout**, **early stopping**, **augmentation** và **weight decay**."
+        },
+        {
+          "key": "C",
+          "markdown": "Tốc độ học $\\eta$ càng lớn thì quá trình hội tụ càng êm và không bao giờ dao động."
+        },
+        {
+          "key": "D",
+          "markdown": "Một *epoch* là một bước cập nhật trọng số trên đúng một mini-batch."
+        }
+      ],
+      "answer": "B",
+      "explanation": {
+        "note": null,
+        "summaryMarkdown": "- Đúng các khái niệm cốt lõi của Deep Learning: backprop (chain rule), gradient descent, optimizer (SGD/Adam), cách xử lý vanishing gradient (ReLU, residual $F(x)+x$, BatchNorm, khởi tạo tốt) và kỹ thuật chống overfit.",
+        "eliminationMarkdown": "**A** `sigmoid` sâu chính là nguyên nhân gây vanishing gradient; **C** $\\eta$ quá lớn gây dao động/phân kỳ; **D** 1 epoch là 1 lượt đi qua **toàn bộ** tập train.",
+        "rawMarkdown": "  - Đúng các khái niệm cốt lõi của Deep Learning: backprop (chain rule), gradient descent, optimizer (SGD/Adam), cách xử lý vanishing gradient (ReLU, residual $F(x)+x$, BatchNorm, khởi tạo tốt) và kỹ thuật chống overfit.\n  - *Loại trừ:* **A** `sigmoid` sâu chính là nguyên nhân gây vanishing gradient; **C** $\\eta$ quá lớn gây dao động/phân kỳ; **D** 1 epoch là 1 lượt đi qua **toàn bộ** tập train."
+      },
+      "contentHash": "73c4b6cbec38"
+    },
+    {
+      "id": "python-ds-122-q160",
+      "number": 160,
+      "chapterId": "ch-11",
+      "difficulty": "Vận dụng",
+      "type": "Code tracing",
+      "hasCode": false,
+      "codeLanguages": [],
+      "hasMath": true,
+      "hasTable": false,
+      "stemMarkdown": "Một tầng tích chập 2D (CNN) nhận ảnh đầu vào vuông kích thước $n = 32$, kernel $k = 3$, padding $p = 1$, stride $s = 2$. Kích thước không gian đầu ra $\\lfloor(n - k + 2p)/s\\rfloor + 1$ và mô tả **đúng** về **LSTM / Transformer** là:",
+      "options": [
+        {
+          "key": "A",
+          "markdown": "Đầu ra `15×15`; **LSTM** dùng self-attention còn **Transformer** dùng forget/input/output gate."
+        },
+        {
+          "key": "B",
+          "markdown": "Đầu ra `32×32`; **pooling** luôn làm tăng gấp đôi kích thước không gian của feature map."
+        },
+        {
+          "key": "C",
+          "markdown": "Đầu ra `16×16`; **CNN** chia sẻ trọng số kernel trượt và dùng **pooling** giảm kích thước không gian; **LSTM** dùng *cell state* và các cổng *input/forget/output*; **Transformer** dùng *self-attention* và *positional encoding*."
+        },
+        {
+          "key": "D",
+          "markdown": "Đầu ra `17×17`; **Transformer** xử lý tuần tự từng bước thời gian nên không cần *positional encoding*."
+        }
+      ],
+      "answer": "C",
+      "explanation": {
+        "note": null,
+        "summaryMarkdown": "- Công thức kích thước CNN: $\\lfloor(32 - 3 + 2\\cdot 1)/2\\rfloor + 1 = \\lfloor 31/2 \\rfloor + 1 = 15 + 1 = 16$ (`16×16`). Mô tả đúng vai trò của CNN/pooling, LSTM (cell state + cổng) và Transformer (self-attention + positional encoding).",
+        "eliminationMarkdown": "**A** quên `+ 1` và đảo mô tả LSTM/Transformer; **B** pooling làm *giảm* kích thước; **D** sai phép chia nguyên và Transformer *cần* positional encoding vì không xử lý tuần tự.",
+        "rawMarkdown": "  - Công thức kích thước CNN: $\\lfloor(32 - 3 + 2\\cdot 1)/2\\rfloor + 1 = \\lfloor 31/2 \\rfloor + 1 = 15 + 1 = 16$ (`16×16`). Mô tả đúng vai trò của CNN/pooling, LSTM (cell state + cổng) và Transformer (self-attention + positional encoding).\n  - *Loại trừ:* **A** quên `+ 1` và đảo mô tả LSTM/Transformer; **B** pooling làm *giảm* kích thước; **D** sai phép chia nguyên và Transformer *cần* positional encoding vì không xử lý tuần tự."
+      },
+      "contentHash": "80c5e5d7ba34"
     }
   ],
   "appendix": {
